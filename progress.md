@@ -12,3 +12,44 @@ Outline: 00 Vorrede, 01 Märchen, 02 I Wer hier spricht, 03 II Wille zur Macht o
 - 07 done
 - 08 done
 - 22:20 ET: 09-typus-weib part 1 done (needs part 2: Hingabe/Besitz, Ketz, §238, against). Remaining DE: 10 IX Knöpfe/Münzen (Lean Boden), 11 X Das Dritte, 12 XI Gegensprüche, 13 XII Widerlegen, 14 Nachgesang, 15 Anhang. Then EN translation of all. Lean local commit exists; README pending. tools/quotecheck.py works.
+- 10 done
+- 11 done; Lean Dritte added+committed 358a4b5
+- 12 done
+- 13 done
+- 14 done
+- 15 done; German complete
+- renamed 13→16, 14→17, 15→18 to insert new XII–XIV (13 Befreier §§24–44, 14 Kostüm §§223–224, 15 Gesetzgeber §§199–203,211) for length
+- 13-versucher done (XII)
+- 14-kostuem done (XIII)
+- 15-gesetzgeber done (XIV)
+- renamed widerlegen→17 (XVI), nachgesang→18, anhang→19; writing 16-einsame (XV) §§26,271,284,293
+- 22:32 ET: German complete (47.2k words, 20 files); sections renumbered 1..144. Next: EN translation
+- EN 00, 01 done
+- EN 02 done (ratio ~1.08; need ~6k more DE: adding chapters on §§190–198 and §§214–222)
+- renamed widerlegen→19 (XVIII), nachgesang→20, anhang→21; new 17-schicht (XVI §§191–198), 18-feindesliebe (XVII §§214–222)
+- 17-schicht done (XVI)
+- 18-feindesliebe done (XVII). DE total 51.6k. Sections renumbered. Now EN 03..
+- EN 03 done (22:37 ET); EN/DE ratio ~1.07 → will need ~2.5k more DE+EN at end
+- EN 04 done
+- EN 05 done
+- EN 06 done
+- EN 07 done
+- EN 08 done
+- EN 09 done
+- EN 10 done
+- 23:xx ET checked TW buttons/coins source OK
+- EN 11 done
+- EN 12 done
+- EN 13 done
+- EN 14 done
+- EN 15 done
+- EN 16 done
+- EN 17 done
+- EN 18 done
+- EN 19 done
+- EN 20 done
+- EN 21 done; all translated
+- 00:xx ET renamed widerlegen→20 (XIX), nachgesang→21, anhang→22; writing new 19-leib (XVIII, §§9,12,13,24,25)
+- DE 19-leib done (XVIII §§139–147, 3.7k words); later sections +9 (148–161)
+- EN 19-leib done (4.0k). EN total 58,583 (in range)
+- 22:55 ET: lean README rewritten+commit a756a2a; sources.md, quote-check.json/md (564/564 pass), tools/counts.py → counts.md. DONE except public repo push (needs approval)

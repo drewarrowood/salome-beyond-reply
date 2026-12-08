@@ -2,6 +2,6 @@
 
 A book-length answer by the house likeness of Lou Andreas-Salomé to Nietzsche's (house likeness) [*Beyond Helpful and Harmless*](https://github.com/drewarrowood/nietzsche-alignment-lectures). It is written in German first, and the English translation will follow.
 
-**Status, 7 Dec 2026:** the German preface and chapters 01–09 are drafted (about 24,900 words; chapter 09 may be incomplete). Chapters 10–15, the English edition, sources.md and the quote check are still to come. The outline is in `progress.md`.
+**Status, 7 Dec 2026:** complete first edition. German (de/, 55,351 words) and the author's English (en/, 58,583 words), §§1–161, in 22 files. All 564 quotations are checked in `quote-check.md`; 66 of them come from OCR scans and are flagged in `sources.md`. Word counts are in `counts.md`.
 
-Lean: [drewarrowood/salome-lean-beyond](https://github.com/drewarrowood/salome-lean-beyond).
+Lean: [drewarrowood/salome-lean-beyond](https://github.com/drewarrowood/salome-lean-beyond) (18 theorems, no `sorry`).

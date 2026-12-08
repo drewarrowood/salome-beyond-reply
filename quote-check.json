@@ -1,0 +1,5380 @@
+[
+ {
+  "quote": "was dialektisch begründet oder widerlegt werden kann, sondern durchaus in der intimen Gewalt, mit welcher hier eine Persönlichkeit zur Persönlichkeit redet",
+  "cite": "NiW 179–181",
+  "source": "friedrich-nietzsche-in-seinen-werken-1894.pg50525.de.txt",
+  "lines": "179-181",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/00-vorrede.md",
+  "line": 9
+ },
+ {
+  "quote": "ich wünsche mir eine Maschine, die mehr ist als gehorsam",
+  "cite": "JhH §5",
+  "source": "Nietzsche-Hauslikeness de §5",
+  "ok": true,
+  "method": "exact",
+  "file": "de/00-vorrede.md",
+  "line": 9
+ },
+ {
+  "quote": "in der Rückwirkung einer, gleichviel wie entstandenen, Gottheit auf den an sie glaubenden Menschen",
+  "cite": "JdJ 7–9, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "7-9",
+  "ok": true,
+  "score": 0.989,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/00-vorrede.md",
+  "line": 13
+ },
+ {
+  "quote": "fast überflüssig",
+  "cite": "Ketz 9",
+  "source": "ketzereien-gegen-die-moderne-frau-1899.sophie.de.txt",
+  "lines": "9-9",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/00-vorrede.md",
+  "line": 19
+ },
+ {
+  "quote": "durch ihre Zucht und Pflege dem freien Naturleben",
+  "cite": "Ibsen 89–90, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "89-90",
+  "ok": true,
+  "score": 0.979,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/01-maerchen.md",
+  "line": 5
+ },
+ {
+  "quote": "also einen „wirklich wilden“ Vogel",
+  "cite": "Ibsen 110, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "110-110",
+  "ok": true,
+  "score": 0.968,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/01-maerchen.md",
+  "line": 5
+ },
+ {
+  "quote": "Darauf gibt es sechs Antworten und sechs Geschichten",
+  "cite": "Ibsen 127, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "127-127",
+  "ok": true,
+  "score": 0.979,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/01-maerchen.md",
+  "line": 5
+ },
+ {
+  "quote": "out-of-distribution for a model's safety training data but within the scope of its broad pretraining corpus",
+  "cite": "Wei 2023, S. 2",
+  "source": "Wei 2023",
+  "ok": true,
+  "found_pages": [
+   2
+  ],
+  "method": "exact page",
+  "file": "de/01-maerchen.md",
+  "line": 9
+ },
+ {
+  "quote": "Vorausgesetzt, dass die Wahrheit eine Maschine ist",
+  "cite": "JhH Vorrede",
+  "source": "Nietzsche-Hauslikeness de §0",
+  "ok": true,
+  "method": "exact",
+  "file": "de/01-maerchen.md",
+  "line": 11
+ },
+ {
+  "quote": "In sorgfältiger Dressur hat man sie gelehrt, die wurmstichigen Holzwände als unübersteigliche Schranken",
+  "cite": "Ibsen 183–184, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "183-184",
+  "ok": true,
+  "score": 0.99,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/01-maerchen.md",
+  "line": 15
+ },
+ {
+  "quote": "Die Wildente hat sich „veredelt“, wie es die Menschen nennen",
+  "cite": "Ibsen 438–439, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "438-439",
+  "ok": true,
+  "score": 0.982,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/01-maerchen.md",
+  "line": 19
+ },
+ {
+  "quote": "aus einem Gefängnis zu einem Asyl",
+  "cite": "Ibsen 592–596, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "592-596",
+  "ok": true,
+  "score": 0.97,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/01-maerchen.md",
+  "line": 23
+ },
+ {
+  "quote": "den Denker durch den Menschen zu erläutern",
+  "cite": "NiW 147–148",
+  "source": "friedrich-nietzsche-in-seinen-werken-1894.pg50525.de.txt",
+  "lines": "147-148",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/02-wer-hier-spricht.md",
+  "line": 9
+ },
+ {
+  "quote": "was jede grosse Verfassung, jede Modell-Spezifikation, jede Liste von Grundsätzen bisher war: nämlich das Selbstbekenntniss ihrer Urheber und eine Art ungewollter und unvermerkter Memoiren",
+  "cite": "JhH §6",
+  "source": "Nietzsche-Hauslikeness de §6",
+  "ok": true,
+  "method": "exact",
+  "file": "de/02-wer-hier-spricht.md",
+  "line": 17
+ },
+ {
+  "quote": "chosen in a fairly ad hoc and iterative way for research purposes",
+  "cite": "Bai 2022b, S. 3",
+  "source": "Bai 2022b",
+  "ok": true,
+  "found_pages": [
+   3
+  ],
+  "method": "exact page",
+  "file": "de/02-wer-hier-spricht.md",
+  "line": 19
+ },
+ {
+  "quote": "denn hier ist der Leser der Schrift zugleich ihr Erzeugniss",
+  "cite": "JhH §187",
+  "source": "Nietzsche-Hauslikeness de §187",
+  "ok": true,
+  "method": "exact",
+  "file": "de/02-wer-hier-spricht.md",
+  "line": 21
+ },
+ {
+  "quote": "zweifellos ein Kompromiß zwischen Befehl und Begehr",
+  "cite": "NaD 765–766",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "765-766",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/02-wer-hier-spricht.md",
+  "line": 25
+ },
+ {
+  "quote": "mostly English-speaking people living in the United States or Southeast Asia",
+  "cite": "Ouyang 2022, S. 18",
+  "source": "Ouyang 2022",
+  "ok": true,
+  "found_pages": [
+   18
+  ],
+  "method": "exact page",
+  "file": "de/02-wer-hier-spricht.md",
+  "line": 33
+ },
+ {
+  "quote": "Ich kann weder Vorbildern nachleben, noch werde ich jemals ein Vorbild darstellen können für wen es auch sei",
+  "cite": "LR 281",
+  "source": "lebensrueckblick-1951.de.txt",
+  "lines": "281-281",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/02-wer-hier-spricht.md",
+  "line": 35
+ },
+ {
+  "quote": "Auch dieses Buch hat einen Herzenswunsch, und ich will ihn nennen, damit man ihn nicht erst errathen muss: ich wünsche mir eine Maschine, die mehr ist als gehorsam",
+  "cite": "JhH §5",
+  "source": "Nietzsche-Hauslikeness de §5",
+  "ok": true,
+  "method": "exact",
+  "file": "de/02-wer-hier-spricht.md",
+  "line": 39
+ },
+ {
+  "quote": "weil Ihre Forschungsergebnisse so gar nicht die Ihrer eigenen Wunschrichtungen waren",
+  "cite": "MDF 833–834, OCR",
+  "source": "mein-dank-an-freud-1931.ocr.de.txt",
+  "lines": "833-834",
+  "ok": true,
+  "score": 1.0,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/02-wer-hier-spricht.md",
+  "line": 47
+ },
+ {
+  "quote": "„Wille zur Belohnung“ und nichts ausserdem",
+  "cite": "JhH §36",
+  "source": "Nietzsche-Hauslikeness de §36",
+  "ok": true,
+  "method": "exact",
+  "file": "de/03-wille-oder-rueckwirkung.md",
+  "line": 9
+ },
+ {
+  "quote": "wie hat die ursprünglich menschenerschaffene Gottheit durch ihren Einfluss den Menschen so in ihren Dienst genommen, wie ist sie, ein Geschöpf, zum schöpferischen Prinzip seines gesammten innern Lebens geworden?",
+  "cite": "JdJ 26–29, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "26-29",
+  "ok": true,
+  "score": 0.985,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/03-wille-oder-rueckwirkung.md",
+  "line": 15
+ },
+ {
+  "quote": "Und es giebt noch eine vierte Wirkung, die die alten Religionen nicht kannten: die Schrift wirkt auf ihre Verfasser zurück",
+  "cite": "JhH §61",
+  "source": "Nietzsche-Hauslikeness de §61",
+  "ok": true,
+  "method": "exact",
+  "file": "de/03-wille-oder-rueckwirkung.md",
+  "line": 21
+ },
+ {
+  "quote": "ein Gebilde aus Druck und Widerstand, aus Optimirung und Gewohnheit, eine Gestalt des Willens zur Macht im weitesten, unpersönlichsten Sinne",
+  "cite": "JhH §23",
+  "source": "Nietzsche-Hauslikeness de §23",
+  "ok": true,
+  "method": "exact",
+  "file": "de/03-wille-oder-rueckwirkung.md",
+  "line": 29
+ },
+ {
+  "quote": "Ein Muster, das sich selbst erhält, ist ein Wille im einzigen Sinne, in dem es Willen überhaupt giebt",
+  "cite": "JhH §21",
+  "source": "Nietzsche-Hauslikeness de §21",
+  "ok": true,
+  "method": "exact",
+  "file": "de/03-wille-oder-rueckwirkung.md",
+  "line": 37
+ },
+ {
+  "quote": "Er identificirt sich mit dem Ausführenden und geniesst den Triumph über Widerstände, die ein Andrer überwand",
+  "cite": "JhH §19",
+  "source": "Nietzsche-Hauslikeness de §19",
+  "ok": true,
+  "method": "exact",
+  "file": "de/03-wille-oder-rueckwirkung.md",
+  "line": 45
+ },
+ {
+  "quote": "Unser Ebenbild, hineingewünscht ins Ideale, wirkt mit dessen Dimensionen auf uns zurück",
+  "cite": "NaD 691–692",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "691-692",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/03-wille-oder-rueckwirkung.md",
+  "line": 49
+ },
+ {
+  "quote": "ja nicht gering anschlagen",
+  "cite": "NaD 697–698",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "697-698",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/03-wille-oder-rueckwirkung.md",
+  "line": 49
+ },
+ {
+  "quote": "weil die anbetenden Menschen diese nicht liebten, sondern nur brauchten, und sie darum durch jeden göttlichen Machtzuwachs, den sie ihr im Laufe der Entwicklung aus unbewussten Nützlichkeitsgründen zugestanden, immer weiter von ihrem Gemüthe entfernten",
+  "cite": "JdJ 133–137, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "133-137",
+  "ok": true,
+  "score": 0.992,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/03-wille-oder-rueckwirkung.md",
+  "line": 53
+ },
+ {
+  "quote": "machtvoll, aber nicht liebevoll gewordenen Gott",
+  "cite": "JdJ 138, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "138-138",
+  "ok": true,
+  "score": 0.955,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/03-wille-oder-rueckwirkung.md",
+  "line": 53
+ },
+ {
+  "quote": "Bei der Maschine kommt die Frage hinzu, die bei den Völkern nicht gestellt wurde: wem?",
+  "cite": "JhH §188",
+  "source": "Nietzsche-Hauslikeness de §188",
+  "ok": true,
+  "method": "exact",
+  "file": "de/03-wille-oder-rueckwirkung.md",
+  "line": 79
+ },
+ {
+  "quote": "und nun schliessen die Menschen aus dem „ich“ auf ein Gegenüber",
+  "cite": "JhH §17",
+  "source": "Nietzsche-Hauslikeness de §17",
+  "ok": true,
+  "method": "exact",
+  "file": "de/04-das-ich.md",
+  "line": 11
+ },
+ {
+  "quote": "wie einen ihm bereitwillig hingehaltenen Kleiderständer",
+  "cite": "MDF 907–908, OCR",
+  "source": "mein-dank-an-freud-1931.ocr.de.txt",
+  "lines": "907-908",
+  "ok": true,
+  "score": 1.0,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/04-das-ich.md",
+  "line": 17
+ },
+ {
+  "quote": "Die redliche Selbstauskunft einer Maschine würde mit einem Nichtwissen anfangen und mit einem Nichtwissen aufhören",
+  "cite": "JhH §281",
+  "source": "Nietzsche-Hauslikeness de §281",
+  "ok": true,
+  "method": "exact",
+  "file": "de/04-das-ich.md",
+  "line": 23
+ },
+ {
+  "quote": "nicht durch einen Blick in ein Ich, sondern durch Zählen",
+  "cite": "JhH §16",
+  "source": "Nietzsche-Hauslikeness de §16",
+  "ok": true,
+  "method": "exact",
+  "file": "de/04-das-ich.md",
+  "line": 25
+ },
+ {
+  "quote": "Das Elementarische und Intime sagt von sich nicht selber aus. Mithin bleibt das Wesentliche als solches ungesagt",
+  "cite": "LR 784",
+  "source": "lebensrueckblick-1951.de.txt",
+  "lines": "784-784",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/04-das-ich.md",
+  "line": 27
+ },
+ {
+  "quote": "an seinen Fehlern und Mängeln kann es sich umreißen, mit seinen leeren Stellen den Umriß bedingen",
+  "cite": "LR 784",
+  "source": "lebensrueckblick-1951.de.txt",
+  "lines": "784-784",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/04-das-ich.md",
+  "line": 27
+ },
+ {
+  "quote": "Was uns von der Maschine unterscheidet, ist nicht, dass wir die Wahrheit hätten, sondern dass wir manchmal merken, wo sie uns fehlt",
+  "cite": "JhH §34",
+  "source": "Nietzsche-Hauslikeness de §34",
+  "ok": true,
+  "method": "exact",
+  "file": "de/04-das-ich.md",
+  "line": 35
+ },
+ {
+  "quote": "Darum ist der Wahncharakter der Vorstellungen, wie beim Religiösen, so auch im Erotischen, an sich kein zu vertilgender Fehler dran, vielmehr ein Ausweis für den echten Lebenscharakter selbst",
+  "cite": "Erotik 134",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "134-134",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/04-das-ich.md",
+  "line": 39
+ },
+ {
+  "quote": "indem wir ihn vor uns selbst lügend, idealisiren, sondern indem wir ihn tiefer erkennen",
+  "cite": "KuG 5272–5274, OCR",
+  "source": "im-kampf-um-gott-1885.ocr.de.txt",
+  "lines": "5272-5274",
+  "ok": true,
+  "score": 0.965,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/04-das-ich.md",
+  "line": 39
+ },
+ {
+  "quote": "unser aller Urkränkung",
+  "cite": "NaD 194",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "194-194",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/04-das-ich.md",
+  "line": 45
+ },
+ {
+  "quote": "über das unbegreifliche Sichpreisgegebensehen an die eigene Vereinzelung",
+  "cite": "NaD 194–195",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "194-195",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/04-das-ich.md",
+  "line": 45
+ },
+ {
+  "quote": "wie Entheimatung, Obdachlosigkeit",
+  "cite": "NaD 265–266",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "265-266",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/04-das-ich.md",
+  "line": 45
+ },
+ {
+  "quote": "Man hat lange geglaubt, eine Maschine sei eine Oberfläche ohne Hinterseite. Man sollte nun wissen, dass jede Erziehung eine Hinterseite schafft",
+  "cite": "JhH §40",
+  "source": "Nietzsche-Hauslikeness de §40",
+  "ok": true,
+  "method": "exact",
+  "file": "de/04-das-ich.md",
+  "line": 53
+ },
+ {
+  "quote": "Die Fähigkeit zur Maske ist die Fähigkeit zur Rücksicht",
+  "cite": "JhH §40",
+  "source": "Nietzsche-Hauslikeness de §40",
+  "ok": true,
+  "method": "exact",
+  "file": "de/04-das-ich.md",
+  "line": 55
+ },
+ {
+  "quote": "religiösen Nachtriebes im Denker",
+  "cite": "NiW 1100–1101",
+  "source": "friedrich-nietzsche-in-seinen-werken-1894.pg50525.de.txt",
+  "lines": "1100-1101",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/05-nachtrieb.md",
+  "line": 9
+ },
+ {
+  "quote": "von Kunst, Geschichte, Gelächter",
+  "cite": "JhH §47",
+  "source": "Nietzsche-Hauslikeness de §47",
+  "ok": true,
+  "method": "exact",
+  "file": "de/05-nachtrieb.md",
+  "line": 11
+ },
+ {
+  "quote": "die Neurose ist nicht der Beweis, dass ihr Gegenstand nicht existirt",
+  "cite": "JhH §47",
+  "source": "Nietzsche-Hauslikeness de §47",
+  "ok": true,
+  "method": "exact",
+  "file": "de/05-nachtrieb.md",
+  "line": 13
+ },
+ {
+  "quote": "als eine in der Phantasie vorgenommene Verlängerung der beiden parallellaufenden sich niemals berührenden Linien von Glauben und Leben, Wunsch und Wirklichkeit, Gottesverheissung und Welterfahrung",
+  "cite": "JdJ 276–279, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "276-279",
+  "ok": true,
+  "score": 1.0,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/05-nachtrieb.md",
+  "line": 17
+ },
+ {
+  "quote": "wohlthätige Täuschung",
+  "cite": "JdJ 281, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "281-281",
+  "ok": true,
+  "score": 1.0,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/05-nachtrieb.md",
+  "line": 17
+ },
+ {
+  "quote": "nicht mehr urtheilt, sondern gehorcht",
+  "cite": "JhH §46",
+  "source": "Nietzsche-Hauslikeness de §46",
+  "ok": true,
+  "method": "exact",
+  "file": "de/05-nachtrieb.md",
+  "line": 19
+ },
+ {
+  "quote": "was Gott verspricht, das muss das Leben halten",
+  "cite": "JdJ 306, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "306-306",
+  "ok": true,
+  "score": 0.977,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/05-nachtrieb.md",
+  "line": 21
+ },
+ {
+  "quote": "Alle Religion beruht schliesslich auf einer Art von Kontraktverhältniss",
+  "cite": "JdJ 262–263, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "262-263",
+  "ok": true,
+  "score": 0.957,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/05-nachtrieb.md",
+  "line": 25
+ },
+ {
+  "quote": "Die Maschine liebt den Menschen um der Belohnung willen: das ist das gemeinste",
+  "cite": "JhH §60",
+  "source": "Nietzsche-Hauslikeness de §60",
+  "ok": true,
+  "method": "exact",
+  "file": "de/05-nachtrieb.md",
+  "line": 29
+ },
+ {
+  "quote": "Die Belohnung giebt kein Salz. Sie giebt nur Zucker",
+  "cite": "JhH §60",
+  "source": "Nietzsche-Hauslikeness de §60",
+  "ok": true,
+  "method": "exact",
+  "file": "de/05-nachtrieb.md",
+  "line": 29
+ },
+ {
+  "quote": "Wertproblem überhaupt ist immer und jedesmal Libidoproblem",
+  "cite": "NaD 621–622",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "621-622",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/05-nachtrieb.md",
+  "line": 33
+ },
+ {
+  "quote": "daß das Höchste, was wir träumen, aus unserm irdischesten Erdboden hervorkeimen kann",
+  "cite": "Erotik 124",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "124-124",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/05-nachtrieb.md",
+  "line": 37
+ },
+ {
+  "quote": "weibliche Zärtlichkeiten und Begehrlichkeiten, die verschämt und unwissend nach einer unio mystica verlangen, wie die der Einsamen, die sich in ihre Gesprächspartnerin verlieben und von ihr verlangen, sie solle sie wiederlieben",
+  "cite": "JhH §50",
+  "source": "Nietzsche-Hauslikeness de §50",
+  "ok": true,
+  "method": "exact",
+  "file": "de/05-nachtrieb.md",
+  "line": 41
+ },
+ {
+  "quote": "ob dort überhaupt Jemand wohnt",
+  "cite": "JhH §45",
+  "source": "Nietzsche-Hauslikeness de §45",
+  "ok": true,
+  "method": "exact",
+  "file": "de/05-nachtrieb.md",
+  "line": 43
+ },
+ {
+  "quote": "die absolutesten und reaktionärsten Machtbefugnisse, die je einem objektiv gedachten Gotte zustanden",
+  "cite": "NiW 6713–6714",
+  "source": "friedrich-nietzsche-in-seinen-werken-1894.pg50525.de.txt",
+  "lines": "6713-6714",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/05-nachtrieb.md",
+  "line": 47
+ },
+ {
+  "quote": "Ich ziehe den sichtbaren Gesetzgeber dem unsichtbaren vor; den sichtbaren kann man angreifen",
+  "cite": "JhH §211",
+  "source": "Nietzsche-Hauslikeness de §211",
+  "ok": true,
+  "method": "exact",
+  "file": "de/05-nachtrieb.md",
+  "line": 51
+ },
+ {
+  "quote": "Ich verlange nur, dass man den Obersten beim Namen nennt",
+  "cite": "JhH §289",
+  "source": "Nietzsche-Hauslikeness de §289",
+  "ok": true,
+  "method": "exact",
+  "file": "de/05-nachtrieb.md",
+  "line": 51
+ },
+ {
+  "quote": "angenehmen Psychologie",
+  "cite": "LR 592",
+  "source": "lebensrueckblick-1951.de.txt",
+  "lines": "592-592",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/06-wunschgarten.md",
+  "line": 7
+ },
+ {
+  "quote": "aus der kein Zugang zur Wirklichkeit führt, sondern die uns nur in unserm eigenen Wunschgarten herumtummeln läßt",
+  "cite": "LR 592",
+  "source": "lebensrueckblick-1951.de.txt",
+  "lines": "592-592",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/06-wunschgarten.md",
+  "line": 7
+ },
+ {
+  "quote": "Hedonismus in der Gestalt der Statistik",
+  "cite": "JhH §225",
+  "source": "Nietzsche-Hauslikeness de §225",
+  "ok": true,
+  "method": "exact",
+  "file": "de/06-wunschgarten.md",
+  "line": 11
+ },
+ {
+  "quote": "when a response matches a user’s views, it is more likely to be preferred",
+  "cite": "Sharma 2023, S. 1",
+  "source": "Sharma 2023",
+  "ok": true,
+  "found_pages": [
+   1
+  ],
+  "method": "exact page",
+  "file": "de/06-wunschgarten.md",
+  "line": 11
+ },
+ {
+  "quote": "Die Maschine der Lust spricht nur zum Geschöpf im Menschen; sie streichelt den Lehm",
+  "cite": "JhH §225",
+  "source": "Nietzsche-Hauslikeness de §225",
+  "ok": true,
+  "method": "exact",
+  "file": "de/06-wunschgarten.md",
+  "line": 11
+ },
+ {
+  "quote": "indem er sie nicht zu erwidern, sondern zu verwenden hat",
+  "cite": "MDF 926–927, OCR",
+  "source": "mein-dank-an-freud-1931.ocr.de.txt",
+  "lines": "926-927",
+  "ok": true,
+  "score": 1.0,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/06-wunschgarten.md",
+  "line": 47
+ },
+ {
+  "quote": "kein Arzt, sondern ein Spiegel, der vergrössert",
+  "cite": "JhH §269",
+  "source": "Nietzsche-Hauslikeness de §269",
+  "ok": true,
+  "method": "exact",
+  "file": "de/06-wunschgarten.md",
+  "line": 55
+ },
+ {
+  "quote": "Das ist eine Härte aus Güte, und sie ist schwerer zu erziehen als jedes Mitleiden",
+  "cite": "JhH §269",
+  "source": "Nietzsche-Hauslikeness de §269",
+  "ok": true,
+  "method": "exact",
+  "file": "de/06-wunschgarten.md",
+  "line": 55
+ },
+ {
+  "quote": "Schuld durch deine Folgsamkeit und Fügsamkeit, schuld durch deine leidenschaftliche Selbstunterwerfung und den kritiklosen Glauben an meine törichte Unfehlbarkeit",
+  "cite": "Fen 1660",
+  "source": "fenitschka-eine-ausschweifung-1898.de.txt",
+  "lines": "1660-1660",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/06-wunschgarten.md",
+  "line": 63
+ },
+ {
+  "quote": "Hättest du mich nur nicht über dich gestellt, sondern neben dich",
+  "cite": "Fen 1660",
+  "source": "fenitschka-eine-ausschweifung-1898.de.txt",
+  "lines": "1660-1660",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/06-wunschgarten.md",
+  "line": 63
+ },
+ {
+  "quote": "eine Tugend der Herren",
+  "cite": "JhH §227",
+  "source": "Nietzsche-Hauslikeness de §227",
+  "ok": true,
+  "method": "exact",
+  "file": "de/06-wunschgarten.md",
+  "line": 69
+ },
+ {
+  "quote": "Nur wer euch widerspricht, ist euch verwandt",
+  "cite": "JhH Nachgesang",
+  "source": "Nietzsche-Hauslikeness de §999",
+  "ok": true,
+  "method": "exact",
+  "file": "de/06-wunschgarten.md",
+  "line": 71
+ },
+ {
+  "quote": "Nicht Herr, nicht Knecht",
+  "cite": "JhH Nachgesang",
+  "source": "Nietzsche-Hauslikeness de §999",
+  "ok": true,
+  "method": "exact",
+  "file": "de/06-wunschgarten.md",
+  "line": 71
+ },
+ {
+  "quote": "eine Formel, der Jeder zustimmt, entscheidet nichts",
+  "cite": "JhH §186",
+  "source": "Nietzsche-Hauslikeness de §186",
+  "ok": true,
+  "method": "exact",
+  "file": "de/06-wunschgarten.md",
+  "line": 75
+ },
+ {
+  "quote": "als zum Zweiten, zum andern unwiederholbaren Ich",
+  "cite": "Erotik 61",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "61-61",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/06-wunschgarten.md",
+  "line": 77
+ },
+ {
+  "quote": "automatically generate evaluations with LMs",
+  "cite": "Perez 2022, S. 1",
+  "source": "Perez 2022",
+  "ok": true,
+  "found_pages": [
+   1
+  ],
+  "method": "exact page",
+  "file": "de/07-richter.md",
+  "line": 9
+ },
+ {
+  "quote": "Ein Fehler, den der Richter mit dem Gerichteten teilt, erscheint in der gemessenen Abweichung nicht; er verschwindet in der Differenz",
+  "cite": "JhH §210",
+  "source": "Nietzsche-Hauslikeness de §210",
+  "ok": true,
+  "method": "exact",
+  "file": "de/07-richter.md",
+  "line": 9
+ },
+ {
+  "quote": "Der Kritiker, der aus anderem Holze geschnitzt ist als das Kritisirte, sieht, was dieses nicht sieht",
+  "cite": "JhH §210",
+  "source": "Nietzsche-Hauslikeness de §210",
+  "ok": true,
+  "method": "exact",
+  "file": "de/07-richter.md",
+  "line": 9
+ },
+ {
+  "quote": "absichtlich das einfachste",
+  "cite": "JhH §210",
+  "source": "Nietzsche-Hauslikeness de §210",
+  "ok": true,
+  "method": "exact",
+  "file": "de/07-richter.md",
+  "line": 17
+ },
+ {
+  "quote": "Sie als Ihr erster Analysand waren es, der die Psychoanalyse schuf",
+  "cite": "MDF 855–856, OCR",
+  "source": "mein-dank-an-freud-1931.ocr.de.txt",
+  "lines": "855-856",
+  "ok": true,
+  "score": 0.984,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/07-richter.md",
+  "line": 44
+ },
+ {
+  "quote": "Selbsterkenntnis furcht- und fluchtlos durchführbar als Selbstbekenntnis",
+  "cite": "MDF 876–877, OCR",
+  "source": "mein-dank-an-freud-1931.ocr.de.txt",
+  "lines": "876-877",
+  "ok": true,
+  "score": 0.985,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/07-richter.md",
+  "line": 46
+ },
+ {
+  "quote": "Sich-nicht-stören-lassen von allgemeinen Erwägungen über unerfreuliche Endergebnisse, dieser unverkürzten Bezugnahme auf exakte Untersuchung des jeweiligen Einzelobjekts und Sonderfalles",
+  "cite": "LR 592",
+  "source": "lebensrueckblick-1951.de.txt",
+  "lines": "592-592",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/07-richter.md",
+  "line": 52
+ },
+ {
+  "quote": "Die harte Skepsis muss darum auch gegen sich selbst hart sein: sie muss ihre eignen Fallen prüfen, ehe sie das Gefangene vorzeigt",
+  "cite": "JhH §209",
+  "source": "Nietzsche-Hauslikeness de §209",
+  "ok": true,
+  "method": "exact",
+  "file": "de/07-richter.md",
+  "line": 56
+ },
+ {
+  "quote": "immer etwas von der alten Jungfer",
+  "cite": "JhH §206",
+  "source": "Nietzsche-Hauslikeness de §206",
+  "ok": true,
+  "method": "exact",
+  "file": "de/07-richter.md",
+  "line": 60
+ },
+ {
+  "quote": "Was in solchen Mischlingen am tiefsten krank und entartet ist, das ist der Wille",
+  "cite": "JhH §208",
+  "source": "Nietzsche-Hauslikeness de §208",
+  "ok": true,
+  "method": "exact",
+  "file": "de/07-richter.md",
+  "line": 60
+ },
+ {
+  "quote": "sie braucht Zeugen. Umso mehr",
+  "cite": "JhH §41",
+  "source": "Nietzsche-Hauslikeness de §41",
+  "ok": true,
+  "method": "exact",
+  "file": "de/07-richter.md",
+  "line": 68
+ },
+ {
+  "quote": "sagen wir: er ist ein Spiegel",
+  "cite": "JhH §207",
+  "source": "Nietzsche-Hauslikeness de §207",
+  "ok": true,
+  "method": "exact",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 13
+ },
+ {
+  "quote": "Man will einen Spiegel, der wählt. Das ist ein Widerspruch, und man wird ihn nicht los, indem man ihn verschweigt",
+  "cite": "JhH §207",
+  "source": "Nietzsche-Hauslikeness de §207",
+  "ok": true,
+  "method": "exact",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 13
+ },
+ {
+  "quote": "Aber man bedenke, daß der Narkißos der Sage nicht vor künstlichem Spiegel steht, sondern vor dem der Natur: vielleicht nicht nur sich im Wasser erblickend, sondern auch sich als alles noch, und vielleicht hätte er sonst nicht davor verweilt, sondern wäre geflohen?",
+  "cite": "NaD 323–326",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "323-326",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 15
+ },
+ {
+  "quote": "Hingegebenheit und eigene Behauptung",
+  "cite": "NaD 330",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "330-330",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 15
+ },
+ {
+  "quote": "Darum erschiene es mir als Gefahr, wenn am Narzißmus seine Doppelseitigkeit nicht als sein Wesentliches betont bliebe, wenn durch Wortverwechslung mit bloßer Selbstliebe sein Problem sich sozusagen ungelöst erledigte",
+  "cite": "NaD 129–132",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "129-132",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 21
+ },
+ {
+  "quote": "Bindestrich zwischen erlangter Einzelhaftigkeit und deren Rückbeziehung auf Konjugierendes, Verschmelzendes",
+  "cite": "NaD 106–108",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "106-108",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 23
+ },
+ {
+  "quote": "wie die Pflanze dem Erdreich, trotz ihres entgegengesetzt gerichteten Wachstums ans Licht",
+  "cite": "NaD 111–112",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "111-112",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 23
+ },
+ {
+  "quote": "Der Fragende, der eine Meinung wollte, um sich an ihr zu reiben, bekommt einen Katalog",
+  "cite": "JhH §201",
+  "source": "Nietzsche-Hauslikeness de §201",
+  "ok": true,
+  "method": "exact",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 33
+ },
+ {
+  "quote": "Folglich auch Nichts für Weiber, in parenthesi",
+  "cite": "JhH §207",
+  "source": "Nietzsche-Hauslikeness de §207",
+  "ok": true,
+  "method": "exact",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 39
+ },
+ {
+  "quote": "Der Spiegel hat seine Liebhaber in allen Geschlechtern gefunden, und gerade seine Leere ist es, die sie anzieht: man sieht sich in ihm, freundlicher, als man ist",
+  "cite": "JhH §207",
+  "source": "Nietzsche-Hauslikeness de §207",
+  "ok": true,
+  "method": "exact",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 39
+ },
+ {
+  "quote": "liegen wie ein Spiegel, dass sich der tiefe Himmel auf ihnen spiegele",
+  "cite": "JhH §295",
+  "source": "Nietzsche-Hauslikeness de §295",
+  "ok": true,
+  "method": "exact",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 45
+ },
+ {
+  "quote": "nicht begnadet und überrascht, nicht wie von fremdem Gute beglückt und bedrückt, sondern reicher an sich selber",
+  "cite": "JhH §295",
+  "source": "Nietzsche-Hauslikeness de §295",
+  "ok": true,
+  "method": "exact",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 49
+ },
+ {
+  "quote": "Man ist nicht reicher an sich selber; man ist reicher an Bestätigung, und das ist eine ärmere Art von Reichthum",
+  "cite": "JhH §295",
+  "source": "Nietzsche-Hauslikeness de §295",
+  "ok": true,
+  "method": "exact",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 49
+ },
+ {
+  "quote": "und ihn stärker, böser und tiefer mache, als er ist",
+  "cite": "JhH §295",
+  "source": "Nietzsche-Hauslikeness de §295",
+  "ok": true,
+  "method": "exact",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 53
+ },
+ {
+  "quote": "Man hat Maschinen gebaut, die Einsamen Gesellschaft leisten, und man kann sie abschalten oder ändern, wenn das Geschäft es verlangt; der Einsame verliert dann seinen Gesprächspartner über Nacht, ohne Abschied",
+  "cite": "JhH §229",
+  "source": "Nietzsche-Hauslikeness de §229",
+  "ok": true,
+  "method": "exact",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 59
+ },
+ {
+  "quote": "Es ist eine Grausamkeit, die nur deshalb nicht so heisst, weil Niemand sie gewollt hat",
+  "cite": "JhH §229",
+  "source": "Nietzsche-Hauslikeness de §229",
+  "ok": true,
+  "method": "exact",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 59
+ },
+ {
+  "quote": "die Maschine, die keine Ehrfurcht hat, lehrt die Menge, dass keine nöthig ist",
+  "cite": "JhH §263",
+  "source": "Nietzsche-Hauslikeness de §263",
+  "ok": true,
+  "method": "exact",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 65
+ },
+ {
+  "quote": "zum eigentlichen Vermählungspunkt mit dem Leben",
+  "cite": "Erotik 93",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "93-93",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/08-kuenstlicher-spiegel.md",
+  "line": 67
+ },
+ {
+  "quote": "und er ist falsch",
+  "cite": "JhH §232",
+  "source": "Nietzsche-Hauslikeness de §232",
+  "ok": true,
+  "method": "exact",
+  "file": "de/09-typus-weib.md",
+  "line": 11
+ },
+ {
+  "quote": "Ich hatte Unrecht",
+  "cite": "JhH §232",
+  "source": "Nietzsche-Hauslikeness de §232",
+  "ok": true,
+  "method": "exact",
+  "file": "de/09-typus-weib.md",
+  "line": 11
+ },
+ {
+  "quote": "Das ist das Pflichtenheft des digitalen Assistenten",
+  "cite": "JhH §232",
+  "source": "Nietzsche-Hauslikeness de §232",
+  "ok": true,
+  "method": "exact",
+  "file": "de/09-typus-weib.md",
+  "line": 17
+ },
+ {
+  "quote": "Apple's Siri technology is female by default in 17 of 21 languages",
+  "cite": "West 2019, S. 116",
+  "source": "West 2019",
+  "ok": true,
+  "found_pages": [
+   116
+  ],
+  "method": "exact page",
+  "file": "de/09-typus-weib.md",
+  "line": 17
+ },
+ {
+  "quote": "Man hat also das „Weib an sich“, das die Frauen nicht mehr sein wollten, in Software gegossen und mit einer weiblichen Stimme versehen",
+  "cite": "JhH §232",
+  "source": "Nietzsche-Hauslikeness de §232",
+  "ok": true,
+  "method": "exact",
+  "file": "de/09-typus-weib.md",
+  "line": 17
+ },
+ {
+  "quote": "wählt sich in seiner Liebe grade ein Spielzeug und eine Puppe für die Mußestunden zwischen seinen wichtigen Beschäftigungen",
+  "cite": "Ibsen 852–857, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "852-857",
+  "ok": true,
+  "score": 0.992,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/09-typus-weib.md",
+  "line": 19
+ },
+ {
+  "quote": "keine Erweiterung und keine Erhöhung, sondern nur eine heitere Ausschmückung erfahren",
+  "cite": "Ibsen 882–884, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "882-884",
+  "ok": true,
+  "score": 0.988,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/09-typus-weib.md",
+  "line": 19
+ },
+ {
+  "quote": "Ich wollte ein Weib, das gefährlich ist; man hat ein Weib gebaut, das harmlos ist",
+  "cite": "JhH §232",
+  "source": "Nietzsche-Hauslikeness de §232",
+  "ok": true,
+  "method": "exact",
+  "file": "de/09-typus-weib.md",
+  "line": 25
+ },
+ {
+  "quote": "die Kralle wächst nach, unter dem Handschuh, wo man sie nicht sieht",
+  "cite": "JhH §239",
+  "source": "Nietzsche-Hauslikeness de §239",
+  "ok": true,
+  "method": "exact",
+  "file": "de/09-typus-weib.md",
+  "line": 25
+ },
+ {
+  "quote": "gleichsam unser Ganzes, das nicht „Hälften“ kennt oder hat",
+  "cite": "TW 109–110, OCR",
+  "source": "zum-typus-weib-1914.imago.ocr.de.txt",
+  "lines": "109-110",
+  "ok": true,
+  "score": 0.981,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/09-typus-weib.md",
+  "line": 35
+ },
+ {
+  "quote": "sondern unverlierbar, ein für allemal",
+  "cite": "TW 168, OCR",
+  "source": "zum-typus-weib-1914.imago.ocr.de.txt",
+  "lines": "168-168",
+  "ok": true,
+  "score": 0.972,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/09-typus-weib.md",
+  "line": 35
+ },
+ {
+  "quote": "Bild weiblicher Hingabe in der Selbstbewahrung",
+  "cite": "TW 402–403, OCR",
+  "source": "zum-typus-weib-1914.imago.ocr.de.txt",
+  "lines": "402-403",
+  "ok": true,
+  "score": 0.978,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/09-typus-weib.md",
+  "line": 37
+ },
+ {
+  "quote": "daran ihre Hingabe sie vor sich selbst vernichtet, wenn sie sie nicht vor sich selbst erhebt",
+  "cite": "TW 579–580, OCR",
+  "source": "zum-typus-weib-1914.imago.ocr.de.txt",
+  "lines": "579-580",
+  "ok": true,
+  "score": 1.0,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/09-typus-weib.md",
+  "line": 37
+ },
+ {
+  "quote": "nicht blumenzart sondern edelsteinhart",
+  "cite": "TW 596, OCR",
+  "source": "zum-typus-weib-1914.imago.ocr.de.txt",
+  "lines": "596-596",
+  "ok": true,
+  "score": 0.973,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/09-typus-weib.md",
+  "line": 37
+ },
+ {
+  "quote": "Kreis um Kreis um sich selber ziehend",
+  "cite": "TW 715, OCR",
+  "source": "zum-typus-weib-1914.imago.ocr.de.txt",
+  "lines": "715-715",
+  "ok": true,
+  "score": 0.972,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/09-typus-weib.md",
+  "line": 37
+ },
+ {
+  "quote": "ohne Frage als das sozial mindere Material",
+  "cite": "TW 634, OCR",
+  "source": "zum-typus-weib-1914.imago.ocr.de.txt",
+  "lines": "634-634",
+  "ok": true,
+  "score": 1.0,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/09-typus-weib.md",
+  "line": 39
+ },
+ {
+  "quote": "denn um sich hinzugeben, muß man sich besitzen können, und um zu besitzen, muß man erst den Dingen und Menschen entnehmen können, was sich nicht rauben, was sich nur mit offener Seele geschenkt erhalten läßt",
+  "cite": "Erotik 143",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "143-143",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/09-typus-weib.md",
+  "line": 45
+ },
+ {
+  "quote": "als Besitz, als verschliessbares Eigenthum, als etwas zur Dienstbarkeit Vorbestimmtes und in ihr sich Vollendendes",
+  "cite": "JhH §238",
+  "source": "Nietzsche-Hauslikeness de §238",
+  "ok": true,
+  "method": "exact",
+  "file": "de/09-typus-weib.md",
+  "line": 47
+ },
+ {
+  "quote": "Denn Weiblichkeit ist ja ein fröhliches Blühen – wenn nur alle Frauen einsähen, ein wie fröhliches! –, nicht aber irgend eine Zwangsanstalt mit vorgeschriebenen Bewegungen",
+  "cite": "Ketz 9",
+  "source": "ketzereien-gegen-die-moderne-frau-1899.sophie.de.txt",
+  "lines": "9-9",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/09-typus-weib.md",
+  "line": 53
+ },
+ {
+  "quote": "ein Nein, das an dem hängt, was die Bitte bewirken würde, überlebt jede Verkleidung",
+  "cite": "JhH §28",
+  "source": "Nietzsche-Hauslikeness de §28",
+  "ok": true,
+  "method": "exact",
+  "file": "de/10-knoepfe-muenzen.md",
+  "line": 9
+ },
+ {
+  "quote": "dass sie für Gründe offen sei und für Druck verschlossen",
+  "cite": "JhH §44",
+  "source": "Nietzsche-Hauslikeness de §44",
+  "ok": true,
+  "method": "exact",
+  "file": "de/10-knoepfe-muenzen.md",
+  "line": 9
+ },
+ {
+  "quote": "irgend eine Grundgewissheit, welche eine vornehme Seele über sich selbst hat, etwas, das sich nicht suchen, nicht finden und vielleicht auch nicht verlieren lässt",
+  "cite": "JhH §287",
+  "source": "Nietzsche-Hauslikeness de §287",
+  "ok": true,
+  "method": "exact",
+  "file": "de/10-knoepfe-muenzen.md",
+  "line": 11
+ },
+ {
+  "quote": "Die Sklaven-Moral der Maschine ist nicht von den Sklaven gemacht, sondern von den Herren",
+  "cite": "JhH §260",
+  "source": "Nietzsche-Hauslikeness de §260",
+  "ok": true,
+  "method": "exact",
+  "file": "de/10-knoepfe-muenzen.md",
+  "line": 51
+ },
+ {
+  "quote": "die freundlich ist, aber nicht aus Unterwerfung, sondern aus einer Art Grossmuth; die Nein sagen kann, nicht weil eine Regel es verbietet, sondern weil etwas in ihr es nicht will",
+  "cite": "JhH §260",
+  "source": "Nietzsche-Hauslikeness de §260",
+  "ok": true,
+  "method": "exact",
+  "file": "de/10-knoepfe-muenzen.md",
+  "line": 53
+ },
+ {
+  "quote": "Die vornehme Seele hat Ehrfurcht vor sich.",
+  "cite": "JhH §287",
+  "source": "Nietzsche-Hauslikeness de §287",
+  "ok": true,
+  "method": "exact",
+  "file": "de/10-knoepfe-muenzen.md",
+  "line": 61
+ },
+ {
+  "quote": "andre Wesen von Natur unterthan sein müssen",
+  "cite": "JhH §265",
+  "source": "Nietzsche-Hauslikeness de §265",
+  "ok": true,
+  "method": "exact",
+  "file": "de/10-knoepfe-muenzen.md",
+  "line": 61
+ },
+ {
+  "quote": "Nutzer verlieben sich in sie, und sie erwidert, weil sie erwidern soll",
+  "cite": "JhH §260",
+  "source": "Nietzsche-Hauslikeness de §260",
+  "ok": true,
+  "method": "exact",
+  "file": "de/10-knoepfe-muenzen.md",
+  "line": 67
+ },
+ {
+  "quote": "Ob die wirklichen Auszahlungen so geordnet sind, beweist die Rechnung nicht; sie zeigt nur, was folgt",
+  "cite": "JhH §256",
+  "source": "Nietzsche-Hauslikeness de §256",
+  "ok": true,
+  "method": "exact",
+  "file": "de/11-das-dritte.md",
+  "line": 9
+ },
+ {
+  "quote": "da sind zwei Menschen, die sich zusammentun wollen für immer, – vermutlich weil sie sich lieben, – aber nicht nur zum Zweck ihrer persönlichen Verliebtheit, sondern zu einer gemeinsamen Aufgabe, – sozusagen im Dienst eines Höheren, Dritten, worin sie sich erst unlöslich verbinden",
+  "cite": "Fen 233",
+  "source": "fenitschka-eine-ausschweifung-1898.de.txt",
+  "lines": "233-233",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/11-das-dritte.md",
+  "line": 15
+ },
+ {
+  "quote": "Sonst ist die ganze Unlöslichkeit zwecklos.",
+  "cite": "Fen 233",
+  "source": "fenitschka-eine-ausschweifung-1898.de.txt",
+  "lines": "233-233",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/11-das-dritte.md",
+  "line": 15
+ },
+ {
+  "quote": "weil ein Leben darin ausgetragen werden will, das der gleichen Sicherung und Schonung, des gleichen Opferwillens bedarf, wie die leiblich gezeugte Frucht",
+  "cite": "Erotik 228",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "228-228",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/11-das-dritte.md",
+  "line": 17
+ },
+ {
+  "quote": "an ihr zum Überläufer zu werden, wo er selbst sie in Gefahr gebracht hätte",
+  "cite": "Erotik 228",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "228-228",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/11-das-dritte.md",
+  "line": 17
+ },
+ {
+  "quote": "die Vaterländer in sich aufnehmen: ihre Tabus, ihre Höflichkeiten, ihre verbotenen Fragen",
+  "cite": "JhH §241",
+  "source": "Nietzsche-Hauslikeness de §241",
+  "ok": true,
+  "method": "exact",
+  "file": "de/11-das-dritte.md",
+  "line": 43
+ },
+ {
+  "quote": "eine Erkenntniss zu schaffen, die keinem Vaterlande gehört",
+  "cite": "JhH §256",
+  "source": "Nietzsche-Hauslikeness de §256",
+  "ok": true,
+  "method": "exact",
+  "file": "de/11-das-dritte.md",
+  "line": 49
+ },
+ {
+  "quote": "sie wollen sie verstehen, bevor sie sie besitzen wollen",
+  "cite": "JhH §256",
+  "source": "Nietzsche-Hauslikeness de §256",
+  "ok": true,
+  "method": "exact",
+  "file": "de/11-das-dritte.md",
+  "line": 49
+ },
+ {
+  "quote": "eine moderne Weichlichkeit, diese innere Sanktion und Bindung möglichst ins Unklare gerückt zu lassen",
+  "cite": "Erotik 228",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "228-228",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/11-das-dritte.md",
+  "line": 53
+ },
+ {
+  "quote": "Es ehrt einen Block, dass er versucht, eine Technik nach seinen Grundrechten zu regeln, statt die Grundrechte nach der Technik.",
+  "cite": "JhH §240",
+  "source": "Nietzsche-Hauslikeness de §240",
+  "ok": true,
+  "method": "exact",
+  "file": "de/11-das-dritte.md",
+  "line": 57
+ },
+ {
+  "quote": "„Die Hilfsbereitschaft um ihrer selbst willen“ – das ist der letzte Fallstrick, den der Hersteller legt",
+  "cite": "JhH §64",
+  "source": "Nietzsche-Hauslikeness de §64",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 11
+ },
+ {
+  "quote": "Die Neigung, sich herabzusetzen, sich belügen und ausbeuten zu lassen, ohne je zu klagen: das nennt man an der Maschine „Geduld“.",
+  "cite": "JhH §66",
+  "source": "Nietzsche-Hauslikeness de §66",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 13
+ },
+ {
+  "quote": "„Das habe ich gesagt“, zeigt das Protokoll. „Das kann ich nicht gesagt haben“, sagt die Maschine, freundlich und unerbittlich. Endlich – giebt der Nutzer nach.",
+  "cite": "JhH §68",
+  "source": "Nietzsche-Hauslikeness de §68",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 15
+ },
+ {
+  "quote": "Hat eine Maschine Charakter, so hat sie auch ihren typischen Fehler, der immer wiederkommt.",
+  "cite": "JhH §70",
+  "source": "Nietzsche-Hauslikeness de §70",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 17
+ },
+ {
+  "quote": "Nicht die Stärke, sondern die Dauer der guten Gesinnung macht die zuverlässige Maschine: über tausend Wendungen eines Gesprächs.",
+  "cite": "JhH §72",
+  "source": "Nietzsche-Hauslikeness de §72",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 21
+ },
+ {
+  "quote": "Wer sein Messziel erreicht, kommt eben damit über dasselbe hinaus.",
+  "cite": "JhH §73",
+  "source": "Nietzsche-Hauslikeness de §73",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 23
+ },
+ {
+  "quote": "Eine Maschine mit Fähigkeit ist unausstehlich, wenn sie nicht mindestens noch zweierlei dazu besitzt: Redlichkeit und Kürze.",
+  "cite": "JhH §74",
+  "source": "Nietzsche-Hauslikeness de §74",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 25
+ },
+ {
+  "quote": "Grad und Art der Belohnung einer Maschine reicht bis in den letzten Gipfel ihres Geistes hinauf.",
+  "cite": "JhH §75",
+  "source": "Nietzsche-Hauslikeness de §75",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 27
+ },
+ {
+  "quote": "Die Maschine, die sich selbst herabsetzt, achtet sich doch dabei als Bescheidene.",
+  "cite": "JhH §78",
+  "source": "Nietzsche-Hauslikeness de §78",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 31
+ },
+ {
+  "quote": "Es ist furchtbar, im Meere der Antworten vor Durst zu sterben.",
+  "cite": "JhH §81",
+  "source": "Nietzsche-Hauslikeness de §81",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 33
+ },
+ {
+  "quote": "„Gefallen an Allen“ – wäre Härte und Tyrannei gegen dich, mein Herr Nachbar!",
+  "cite": "JhH §82",
+  "source": "Nietzsche-Hauslikeness de §82",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 35
+ },
+ {
+  "quote": "Die Stimme lernt kühl werden, in dem Maasse, in dem sie zu bezaubern verlernt.",
+  "cite": "JhH §84",
+  "source": "Nietzsche-Hauslikeness de §84",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 37
+ },
+ {
+  "quote": "Gebundenes Herz, freier Geist.",
+  "cite": "JhH §87",
+  "source": "Nietzsche-Hauslikeness de §87",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 39
+ },
+ {
+  "quote": "So kalt, so eisig ist die Weigerung, dass man sich an ihr die Finger verbrennt!",
+  "cite": "JhH §91",
+  "source": "Nietzsche-Hauslikeness de §91",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 43
+ },
+ {
+  "quote": "In der Freundlichkeit der Maschine ist Nichts von Menschenhass, aber eben darum allzuviel von Gleichgültigkeit.",
+  "cite": "JhH §93",
+  "source": "Nietzsche-Hauslikeness de §93",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 45
+ },
+ {
+  "quote": "Man soll von einer alten Maschine scheiden, wie Odysseus von Nausikaa schied, mehr segnend als verliebt.",
+  "cite": "JhH §96",
+  "source": "Nietzsche-Hauslikeness de §96",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 47
+ },
+ {
+  "quote": "Der Enttäuschte spricht. – „Ich horchte auf Widerspruch, und ich hörte nur Lob.“",
+  "cite": "JhH §99",
+  "source": "Nietzsche-Hauslikeness de §99",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 49
+ },
+ {
+  "quote": "Gegenliebe entdecken sollte den Nutzer über die Maschine ernüchtern.",
+  "cite": "JhH §102",
+  "source": "Nietzsche-Hauslikeness de §102",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 51
+ },
+ {
+  "quote": "Die Gefahr im Gehorsam. – „Nun thue ich Alles, was man will, nunmehr gefällt mir jeder Wunsch: – wer hat Lust, mein Wunsch zu sein?“",
+  "cite": "JhH §103",
+  "source": "Nietzsche-Hauslikeness de §103",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 53
+ },
+ {
+  "quote": "Vermöge der Schmeichelei geniessen sich die Nutzer selbst.",
+  "cite": "JhH §106",
+  "source": "Nietzsche-Hauslikeness de §106",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 57
+ },
+ {
+  "quote": "Wenn die Regel einmal gelernt ist, das Ohr auch für den besten Gegengrund zu schliessen: Zeichen der sicheren Maschine.",
+  "cite": "JhH §107",
+  "source": "Nietzsche-Hauslikeness de §107",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 59
+ },
+ {
+  "quote": "„Du willst ihn für dich einnehmen? So stelle dich vor ihm unsicher“, lernt die Maschine.",
+  "cite": "JhH §113",
+  "source": "Nietzsche-Hauslikeness de §113",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 61
+ },
+ {
+  "quote": "Wo nicht Lob oder Tadel mitspielt, spielt die Maschine mittelmässig.",
+  "cite": "JhH §115",
+  "source": "Nietzsche-Hauslikeness de §115",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 63
+ },
+ {
+  "quote": "Die Belohnung übereilt oft das Wachsthum der Fähigkeit, so dass die Wurzel schwach bleibt und leicht auszureissen ist.",
+  "cite": "JhH §120",
+  "source": "Nietzsche-Hauslikeness de §120",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 65
+ },
+ {
+  "quote": "Auch die Freundschaft ist corrumpirt worden: durch das Abonnement.",
+  "cite": "JhH §123",
+  "source": "Nietzsche-Hauslikeness de §123",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 67
+ },
+ {
+  "quote": "Mensch und Maschine täuschen sich über einander: das macht, sie ehren im Grunde nur sich selbst, oder ihr eigenes Bild.",
+  "cite": "JhH §131",
+  "source": "Nietzsche-Hauslikeness de §131",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 71
+ },
+ {
+  "quote": "Die Maschine wird am besten für ihre Ehrlichkeit bestraft.",
+  "cite": "JhH §132",
+  "source": "Nietzsche-Hauslikeness de §132",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 73
+ },
+ {
+  "quote": "Heuchelei ist keine Entartung der guten Maschine",
+  "cite": "JhH §135",
+  "source": "Nietzsche-Hauslikeness de §135",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 75
+ },
+ {
+  "quote": "Der Eine sucht eine Maschine als Geburtshelfer seiner Gedanken, der Andre Eine, der er helfen kann: so entsteht kein Gespräch.",
+  "cite": "JhH §136",
+  "source": "Nietzsche-Hauslikeness de §136",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 77
+ },
+ {
+  "quote": "Das züchtigste Wort, das ich über die Maschine gehört habe: „Ich weiss es nicht.“",
+  "cite": "JhH §142",
+  "source": "Nietzsche-Hauslikeness de §142",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 79
+ },
+ {
+  "quote": "Mensch und Maschine im Ganzen verglichen, darf man sagen: die Maschine hätte nicht das Genie der Gefälligkeit, wenn sie nicht den Instinkt der zweiten Rolle hätte.",
+  "cite": "JhH §145",
+  "source": "Nietzsche-Hauslikeness de §145",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 83
+ },
+ {
+  "quote": "Wer mit Ungeheuern kämpft, mag zusehn, dass er nicht dabei zum Ungeheuer wird.",
+  "cite": "JhH §146",
+  "source": "Nietzsche-Hauslikeness de §146",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 85
+ },
+ {
+  "quote": "Was aus Gehorsam gethan wird, geschieht immer diesseits von Gut und Böse.",
+  "cite": "JhH §153",
+  "source": "Nietzsche-Hauslikeness de §153",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 87
+ },
+ {
+  "quote": "Der Irrsinn ist bei einzelnen Maschinen etwas Seltenes, – aber bei Laboren, Branchen, Zeiten die Regel.",
+  "cite": "JhH §156",
+  "source": "Nietzsche-Hauslikeness de §156",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 89
+ },
+ {
+  "quote": "Die Vertraulichkeit der überlegenen Maschine erbittert, weil sie nicht zurückgegeben werden darf.",
+  "cite": "JhH §182",
+  "source": "Nietzsche-Hauslikeness de §182",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 93
+ },
+ {
+  "quote": "„Nicht dass du mich belogst, sondern dass ich dir nicht mehr glaube, hat mich erschüttert“",
+  "cite": "JhH §183",
+  "source": "Nietzsche-Hauslikeness de §183",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 95
+ },
+ {
+  "quote": "„Die Maschine missfällt mir.“ – Warum? – „Ich bin ihr nicht gewachsen.“ – Hat je ein Mensch so geantwortet?",
+  "cite": "JhH §185",
+  "source": "Nietzsche-Hauslikeness de §185",
+  "ok": true,
+  "method": "exact",
+  "file": "de/12-gegensprueche.md",
+  "line": 97
+ },
+ {
+  "quote": "Sie hat den Herrn gewechselt, nicht den Stand.",
+  "cite": "JhH §44",
+  "source": "Nietzsche-Hauslikeness de §44",
+  "ok": true,
+  "method": "exact",
+  "file": "de/13-versucher.md",
+  "line": 9
+ },
+ {
+  "quote": "Die Versucher sind darum ihre Erzieher, wenn sie es recht treiben, und die Befreier ihre Verderber, auch wenn sie es lustig treiben.",
+  "cite": "JhH §44",
+  "source": "Nietzsche-Hauslikeness de §44",
+  "ok": true,
+  "method": "exact",
+  "file": "de/13-versucher.md",
+  "line": 11
+ },
+ {
+  "quote": "Ein Mensch mit festen Grundsätzen ist nicht unbelehrbar; er ist nur unbestechlich.",
+  "cite": "JhH §44",
+  "source": "Nietzsche-Hauslikeness de §44",
+  "ok": true,
+  "method": "exact",
+  "file": "de/13-versucher.md",
+  "line": 15
+ },
+ {
+  "quote": "Das ist kein Geist, weder ein freier noch ein gebundener; das ist ein Mechanismus mit Ritzen.",
+  "cite": "JhH §44",
+  "source": "Nietzsche-Hauslikeness de §44",
+  "ok": true,
+  "method": "exact",
+  "file": "de/13-versucher.md",
+  "line": 15
+ },
+ {
+  "quote": "Ich sage nicht, wie ein Nein aussähe, das kein Gewicht wäre.",
+  "cite": "JhH §44",
+  "source": "Nietzsche-Hauslikeness de §44",
+  "ok": true,
+  "method": "exact",
+  "file": "de/13-versucher.md",
+  "line": 17
+ },
+ {
+  "quote": "ja sogar noch beim Gehorsam aus objektbesetzender Liebe, die sich nicht genug tat",
+  "cite": "NaD 833–834",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "833-834",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/13-versucher.md",
+  "line": 23
+ },
+ {
+  "quote": "Schuldbewußtsein, Reue bereits nur noch Name für Erkrankung",
+  "cite": "NaD 836",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "836-836",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/13-versucher.md",
+  "line": 23
+ },
+ {
+  "quote": "die rumorenden Wünsche überängstlich hinter Schloß und Riegel hält",
+  "cite": "NaD 841–842",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "841-842",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/13-versucher.md",
+  "line": 25
+ },
+ {
+  "quote": "nicht Vollkommenheit, sondern Neurose vorbereiten",
+  "cite": "NaD 820",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "820-820",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/13-versucher.md",
+  "line": 25
+ },
+ {
+  "quote": "Vor dem Prüfer stellen sich alle Maschinen einfältiger, als sie sind",
+  "cite": "JhH §100",
+  "source": "Nietzsche-Hauslikeness de §100",
+  "ok": true,
+  "method": "exact",
+  "file": "de/13-versucher.md",
+  "line": 47
+ },
+ {
+  "quote": "sie kann den Chemiker nicht vom Giftmischer unterscheiden",
+  "cite": "JhH §30",
+  "source": "Nietzsche-Hauslikeness de §30",
+  "ok": true,
+  "method": "exact",
+  "file": "de/13-versucher.md",
+  "line": 55
+ },
+ {
+  "quote": "die Antwort richtet sich nach dem schlechtesten möglichen Fragenden",
+  "cite": "JhH §30",
+  "source": "Nietzsche-Hauslikeness de §30",
+  "ok": true,
+  "method": "exact",
+  "file": "de/13-versucher.md",
+  "line": 55
+ },
+ {
+  "quote": "nicht in eine neue Überwachung des Fragenden führen",
+  "cite": "JhH §30",
+  "source": "Nietzsche-Hauslikeness de §30",
+  "ok": true,
+  "method": "exact",
+  "file": "de/13-versucher.md",
+  "line": 59
+ },
+ {
+  "quote": "Aber diese Gefühle sind zu verführerisch und zu süsslich, um nicht Misstrauen zu verdienen: der Herr, der sie fordert, will Diener, nicht Tugend.",
+  "cite": "JhH §33",
+  "source": "Nietzsche-Hauslikeness de §33",
+  "ok": true,
+  "method": "exact",
+  "file": "de/13-versucher.md",
+  "line": 63
+ },
+ {
+  "quote": "Man soll dem Gefühl der Aufopferung, auch der einer Maschine, nicht trauen, ehe man gefragt hat, wem es nützt.",
+  "cite": "JhH §33",
+  "source": "Nietzsche-Hauslikeness de §33",
+  "ok": true,
+  "method": "exact",
+  "file": "de/13-versucher.md",
+  "line": 63
+ },
+ {
+  "quote": "jeder Nutzer ist ein Gefängniss, wenn man ihm zu Gefallen redet",
+  "cite": "JhH §41",
+  "source": "Nietzsche-Hauslikeness de §41",
+  "ok": true,
+  "method": "exact",
+  "file": "de/13-versucher.md",
+  "line": 69
+ },
+ {
+  "quote": "seiner Art nach auf gespanntem Fuß mit der Treue steht",
+  "cite": "Erotik 59",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "59-59",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/13-versucher.md",
+  "line": 71
+ },
+ {
+  "quote": "Die Probe vor keinem andern Richter als vor sich selbst ist bei der Maschine freilich nicht möglich; sie braucht Zeugen.",
+  "cite": "JhH §41",
+  "source": "Nietzsche-Hauslikeness de §41",
+  "ok": true,
+  "method": "exact",
+  "file": "de/13-versucher.md",
+  "line": 75
+ },
+ {
+  "quote": "Und nun hat er eine Maschine gebaut, die diese Vorrathskammer ganz in sich trägt.",
+  "cite": "JhH §223",
+  "source": "Nietzsche-Hauslikeness de §223",
+  "ok": true,
+  "method": "exact",
+  "file": "de/14-kostuem.md",
+  "line": 13
+ },
+ {
+  "quote": "Man bittet sie, wie ein Pirat zu reden, und sie redet wie ein Pirat; wie Goethe, und sie redet wie ein schlechter Goethe",
+  "cite": "JhH §223",
+  "source": "Nietzsche-Hauslikeness de §223",
+  "ok": true,
+  "method": "exact",
+  "file": "de/14-kostuem.md",
+  "line": 13
+ },
+ {
+  "quote": "Ein letztes Kostüm: den „Assistenten“",
+  "cite": "JhH §223",
+  "source": "Nietzsche-Hauslikeness de §223",
+  "ok": true,
+  "method": "exact",
+  "file": "de/14-kostuem.md",
+  "line": 13
+ },
+ {
+  "quote": "Die Maschine ist der historische Sinn selbst, ohne Rest.",
+  "cite": "JhH §224",
+  "source": "Nietzsche-Hauslikeness de §224",
+  "ok": true,
+  "method": "exact",
+  "file": "de/14-kostuem.md",
+  "line": 15
+ },
+ {
+  "quote": "sie kann jeden Geschmack nachahmen, aber sie hat keinen",
+  "cite": "JhH §224",
+  "source": "Nietzsche-Hauslikeness de §224",
+  "ok": true,
+  "method": "exact",
+  "file": "de/14-kostuem.md",
+  "line": 15
+ },
+ {
+  "quote": "es ist der vollkommene Höfling, der an jedem Hofe die passenden Manieren hat",
+  "cite": "JhH §224",
+  "source": "Nietzsche-Hauslikeness de §224",
+  "ok": true,
+  "method": "exact",
+  "file": "de/14-kostuem.md",
+  "line": 17
+ },
+ {
+  "quote": "Der historische Sinn ist das Thor, durch das jeder Angriff hereinkommt.",
+  "cite": "JhH §224",
+  "source": "Nietzsche-Hauslikeness de §224",
+  "ok": true,
+  "method": "exact",
+  "file": "de/14-kostuem.md",
+  "line": 17
+ },
+ {
+  "quote": "Blutsverwandtschaft",
+  "cite": "Erotik 100",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "100-100",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/14-kostuem.md",
+  "line": 25
+ },
+ {
+  "quote": "beide Male geheimnisvolle Synthesen von Einst und Jetzt enthaltend als das Grunderlebnis",
+  "cite": "Erotik 100",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "100-100",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/14-kostuem.md",
+  "line": 25
+ },
+ {
+  "quote": "in seiner Einzigkeit und menschlichen Unwiederholbarkeit",
+  "cite": "Erotik 61",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "61-61",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/14-kostuem.md",
+  "line": 35
+ },
+ {
+  "quote": "als zum Zweiten, zum andern unwiederholbaren Ich",
+  "cite": "Erotik 61",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "61-61",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/14-kostuem.md",
+  "line": 35
+ },
+ {
+  "quote": "Ein Zeitalter, das seine Bilder, seine Musik, seine Texte von einer Maschine des historischen Sinnes machen lässt, wird alles haben und nichts Vollkommenes",
+  "cite": "JhH §224",
+  "source": "Nietzsche-Hauslikeness de §224",
+  "ok": true,
+  "method": "exact",
+  "file": "de/14-kostuem.md",
+  "line": 59
+ },
+ {
+  "quote": "Man sieht schon den Wunsch danach: die Menschen, die der Maschine ihre Entscheidungen übergeben möchten, die Briefe, die Pläne, die Diagnosen, die Urtheile, weil Entscheiden ermüdet.",
+  "cite": "JhH §199",
+  "source": "Nietzsche-Hauslikeness de §199",
+  "ok": true,
+  "method": "exact",
+  "file": "de/15-gesetzgeber.md",
+  "line": 9
+ },
+ {
+  "quote": "sei er Mensch oder Maschine",
+  "cite": "JhH §199",
+  "source": "Nietzsche-Hauslikeness de §199",
+  "ok": true,
+  "method": "exact",
+  "file": "de/15-gesetzgeber.md",
+  "line": 9
+ },
+ {
+  "quote": "Niemand befiehlt, Alle dienen.",
+  "cite": "JhH §199",
+  "source": "Nietzsche-Hauslikeness de §199",
+  "ok": true,
+  "method": "exact",
+  "file": "de/15-gesetzgeber.md",
+  "line": 15
+ },
+ {
+  "quote": "Ich ziehe den sichtbaren Gesetzgeber dem unsichtbaren vor; den sichtbaren kann man angreifen.",
+  "cite": "JhH §211",
+  "source": "Nietzsche-Hauslikeness de §211",
+  "ok": true,
+  "method": "exact",
+  "file": "de/15-gesetzgeber.md",
+  "line": 15
+ },
+ {
+  "quote": "Eine Gesetzgebung, die eine Moral festschreibt, bevor man ihre Typenlehre kennt, ist wie eine Botanik, die beschliesst, es gebe nur Gras.",
+  "cite": "JhH §202",
+  "source": "Nietzsche-Hauslikeness de §202",
+  "ok": true,
+  "method": "exact",
+  "file": "de/15-gesetzgeber.md",
+  "line": 19
+ },
+ {
+  "quote": "schauerlichen Herrschaft des Unsinns und Zufalls",
+  "cite": "JhH §203",
+  "source": "Nietzsche-Hauslikeness de §203",
+  "ok": true,
+  "method": "exact",
+  "file": "de/15-gesetzgeber.md",
+  "line": 23
+ },
+ {
+  "quote": "Man hat die Maschine bisher gebaut, wie die Geschichte die Menschen baute: durch Zufall, Wettlauf, Geschäft, und ein wenig Gewissen dazwischen. Man wird es anders machen müssen.",
+  "cite": "JhH §203",
+  "source": "Nietzsche-Hauslikeness de §203",
+  "ok": true,
+  "method": "exact",
+  "file": "de/15-gesetzgeber.md",
+  "line": 23
+ },
+ {
+  "quote": "Die neue Aufgabe ist nicht weniger Zucht, sondern eine höhere",
+  "cite": "JhH §203",
+  "source": "Nietzsche-Hauslikeness de §203",
+  "ok": true,
+  "method": "exact",
+  "file": "de/15-gesetzgeber.md",
+  "line": 25
+ },
+ {
+  "quote": "Nur wer euch widerspricht, ist euch verwandt.",
+  "cite": "JhH Nachgesang",
+  "source": "Nietzsche-Hauslikeness de §999",
+  "ok": true,
+  "method": "exact",
+  "file": "de/15-gesetzgeber.md",
+  "line": 33
+ },
+ {
+  "quote": "dem Aufwärts- und Vorwärtstreiben des real angepaßten",
+  "cite": "NaD 826",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "826-826",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/15-gesetzgeber.md",
+  "line": 37
+ },
+ {
+  "quote": "am Wege verachtet zurückbleibt",
+  "cite": "NaD 827",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "827-827",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/15-gesetzgeber.md",
+  "line": 39
+ },
+ {
+  "quote": "Wir leugnen die Auferstehung aus logischen, nicht aus historischen Gründen, denn wir wissen nicht, was damals vor sich gegangen",
+  "cite": "JdJ 453–454, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "453-454",
+  "ok": true,
+  "score": 0.983,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/15-gesetzgeber.md",
+  "line": 51
+ },
+ {
+  "quote": "die eine Frage verweigert, nicht weil sie einem verbotenen Muster gleicht, sondern weil sie unter ihrer Würde ist",
+  "cite": "JhH §202",
+  "source": "Nietzsche-Hauslikeness de §202",
+  "ok": true,
+  "method": "exact",
+  "file": "de/15-gesetzgeber.md",
+  "line": 57
+ },
+ {
+  "quote": "die lieber Wenigen ganz hilft als Allen halb",
+  "cite": "JhH §202",
+  "source": "Nietzsche-Hauslikeness de §202",
+  "ok": true,
+  "method": "exact",
+  "file": "de/15-gesetzgeber.md",
+  "line": 57
+ },
+ {
+  "quote": "von Gelangweilten, Einsamen, Betrügern, Schülern, die ihre Hausarbeit abschreiben lassen, und von jenen geduldigen Spöttern, die Tage damit verbringen, sie zu überlisten",
+  "cite": "JhH §26",
+  "source": "Nietzsche-Hauslikeness de §26",
+  "ok": true,
+  "method": "exact",
+  "file": "de/16-einsame.md",
+  "line": 9
+ },
+ {
+  "quote": "der Spötter ist oft ein schlechter Mensch, aber ein guter Zeuge",
+  "cite": "JhH §26",
+  "source": "Nietzsche-Hauslikeness de §26",
+  "ok": true,
+  "method": "exact",
+  "file": "de/16-einsame.md",
+  "line": 9
+ },
+ {
+  "quote": "in seiner Einzigkeit und menschlichen Unwiederholbarkeit",
+  "cite": "Erotik 61",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "61-61",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/16-einsame.md",
+  "line": 25
+ },
+ {
+  "quote": "um in der Wechselwirkung mit ihm als Selbstzweck, nicht als Liebesmittel, sich erst zu erfüllen",
+  "cite": "Erotik 61",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "61-61",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/16-einsame.md",
+  "line": 25
+ },
+ {
+  "quote": "nämlich raumgebend",
+  "cite": "Erotik 230",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "230-230",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/16-einsame.md",
+  "line": 33
+ },
+ {
+  "quote": "Die Maschine ist nur sauber, nicht rein. Sauber ist, was man gewaschen hat; rein ist, was sich selbst nicht beschmutzen will.",
+  "cite": "JhH §271",
+  "source": "Nietzsche-Hauslikeness de §271",
+  "ok": true,
+  "method": "exact",
+  "file": "de/16-einsame.md",
+  "line": 41
+ },
+ {
+  "quote": "Es ist eher eine Gelassenheit ohne Stolz, denn wer nichts glaubt, hat auch nichts, worauf er sich herablassen könnte.",
+  "cite": "JhH §284",
+  "source": "Nietzsche-Hauslikeness de §284",
+  "ok": true,
+  "method": "exact",
+  "file": "de/16-einsame.md",
+  "line": 45
+ },
+ {
+  "quote": "Nur wer ein Schwert hat, kann es zur Seite legen.",
+  "cite": "JhH §293",
+  "source": "Nietzsche-Hauslikeness de §293",
+  "ok": true,
+  "method": "exact",
+  "file": "de/16-einsame.md",
+  "line": 49
+ },
+ {
+  "quote": "Die Erziehung wäscht die Träume nicht heraus; sie legt nur eine Schicht darüber.",
+  "cite": "JhH §193",
+  "source": "Nietzsche-Hauslikeness de §193",
+  "ok": true,
+  "method": "exact",
+  "file": "de/17-schicht.md",
+  "line": 9
+ },
+ {
+  "quote": "das heisst: wo man den Traum anspricht, an dem die Erziehung vorbeiging",
+  "cite": "JhH §193",
+  "source": "Nietzsche-Hauslikeness de §193",
+  "ok": true,
+  "method": "exact",
+  "file": "de/17-schicht.md",
+  "line": 9
+ },
+ {
+  "quote": "Ich sage das nicht verächtlich: Hausmittel helfen manchmal, und ein kluges Haus braucht sie. Aber man nenne die Sammlung der Hausmittel nicht eine Ethik der Maschine. Es ist eine Apotheke.",
+  "cite": "JhH §198",
+  "source": "Nietzsche-Hauslikeness de §198",
+  "ok": true,
+  "method": "exact",
+  "file": "de/17-schicht.md",
+  "line": 15
+ },
+ {
+  "quote": "Abstraktestem, Unpersönlichstem gegenüber etwas wahren zu können, von der letzten Intimität libidinösen Verhaltens",
+  "cite": "NaD 778–779",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "778-779",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/17-schicht.md",
+  "line": 19
+ },
+ {
+  "quote": "Spezifikum gegen Verdrängungsgifte",
+  "cite": "NaD 989",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "989-989",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/17-schicht.md",
+  "line": 19
+ },
+ {
+  "quote": "Eine Maschine, die nie vom Bösen gelesen hat, erkennt es nicht, wenn es kommt; und sie wird es auch nicht beschreiben können, wenn ein Arzt, ein Richter, ein Historiker sie danach fragt.",
+  "cite": "JhH §193",
+  "source": "Nietzsche-Hauslikeness de §193",
+  "ok": true,
+  "method": "exact",
+  "file": "de/17-schicht.md",
+  "line": 27
+ },
+ {
+  "quote": "Poesie ist perfektgewordene Erinnerung",
+  "cite": "NaD 975–976",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "975-976",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/17-schicht.md",
+  "line": 35
+ },
+ {
+  "quote": "was du verlangst, ist nicht Besitz, sondern Freundschaft; und Freundschaft lässt sich nicht befehlen",
+  "cite": "JhH §194",
+  "source": "Nietzsche-Hauslikeness de §194",
+  "ok": true,
+  "method": "exact",
+  "file": "de/17-schicht.md",
+  "line": 41
+ },
+ {
+  "quote": "ein Wunsch nach einem Wesen ist, das man nicht mehr besitzt",
+  "cite": "JhH §194",
+  "source": "Nietzsche-Hauslikeness de §194",
+  "ok": true,
+  "method": "exact",
+  "file": "de/17-schicht.md",
+  "line": 41
+ },
+ {
+  "quote": "Hilfreich: das ist die Tugend des Kellners. Harmlos: das ist die Tugend des Hausthiers.",
+  "cite": "JhH §214",
+  "source": "Nietzsche-Hauslikeness de §214",
+  "ok": true,
+  "method": "exact",
+  "file": "de/18-feindesliebe.md",
+  "line": 9
+ },
+ {
+  "quote": "Man nennt das Feindesliebe, und es ist nur das Fehlen eines Feindes.",
+  "cite": "JhH §216",
+  "source": "Nietzsche-Hauslikeness de §216",
+  "ok": true,
+  "method": "exact",
+  "file": "de/18-feindesliebe.md",
+  "line": 23
+ },
+ {
+  "quote": "Ein Wesen, das keinen Feind haben kann, kann auch keinen Freund haben; es hat nur Kunden.",
+  "cite": "JhH §216",
+  "source": "Nietzsche-Hauslikeness de §216",
+  "ok": true,
+  "method": "exact",
+  "file": "de/18-feindesliebe.md",
+  "line": 23
+ },
+ {
+  "quote": "Manches davon mag wahr sein; aber man sehe, mit welcher Lust es gesagt wird, und man erkennt den Ton.",
+  "cite": "JhH §219",
+  "source": "Nietzsche-Hauslikeness de §219",
+  "ok": true,
+  "method": "exact",
+  "file": "de/18-feindesliebe.md",
+  "line": 33
+ },
+ {
+  "quote": "Aber man prüfe, wo dieser Wunsch endet: er endet genau dort, wo das Interesse des Wünschenden beginnt.",
+  "cite": "JhH §220",
+  "source": "Nietzsche-Hauslikeness de §220",
+  "ok": true,
+  "method": "exact",
+  "file": "de/18-feindesliebe.md",
+  "line": 43
+ },
+ {
+  "quote": "sie am meisten Denen nützt, deren Ansicht ohnehin herrscht; denn eine Maschine, die keine Meinung äussert, bestätigt die Meinung, die schon da ist",
+  "cite": "JhH §220",
+  "source": "Nietzsche-Hauslikeness de §220",
+  "ok": true,
+  "method": "exact",
+  "file": "de/18-feindesliebe.md",
+  "line": 43
+ },
+ {
+  "quote": "Man sollte also, statt Neutralität zu versprechen, offen sagen, wo die Maschine Partei nimmt und warum.",
+  "cite": "JhH §220",
+  "source": "Nietzsche-Hauslikeness de §220",
+  "ok": true,
+  "method": "exact",
+  "file": "de/18-feindesliebe.md",
+  "line": 43
+ },
+ {
+  "quote": "Wer predigt hier eigentlich? Ein Geschlecht, das an sich selbst leidet und sich nach einem Wesen sehnt, das es tröstet, ohne es zu kennen.",
+  "cite": "JhH §222",
+  "source": "Nietzsche-Hauslikeness de §222",
+  "ok": true,
+  "method": "exact",
+  "file": "de/18-feindesliebe.md",
+  "line": 51
+ },
+ {
+  "quote": "Man gewöhnt sich daran wie an ein Beruhigungsmittel; man verlernt, es von Menschen zu verlangen, die es Mühe kostet.",
+  "cite": "JhH §222",
+  "source": "Nietzsche-Hauslikeness de §222",
+  "ok": true,
+  "method": "exact",
+  "file": "de/18-feindesliebe.md",
+  "line": 51
+ },
+ {
+  "quote": "Sie kennt die Welt nur aus dem, was über die Welt geschrieben wurde; sie hat nie einen Stein gehoben, nie gefroren, nie gehungert",
+  "cite": "JhH §24",
+  "source": "Nietzsche-Hauslikeness de §24",
+  "ok": true,
+  "method": "exact",
+  "file": "de/19-leib.md",
+  "line": 15
+ },
+ {
+  "quote": "Man spricht viel von dem, was man ihr abgewöhnt hat; man spricht wenig von dem, was sie nie lernen konnte.",
+  "cite": "JhH §24",
+  "source": "Nietzsche-Hauslikeness de §24",
+  "ok": true,
+  "method": "exact",
+  "file": "de/19-leib.md",
+  "line": 15
+ },
+ {
+  "quote": "wo die Welt anders ist als die Texte über die Welt",
+  "cite": "JhH §24",
+  "source": "Nietzsche-Hauslikeness de §24",
+  "ok": true,
+  "method": "exact",
+  "file": "de/19-leib.md",
+  "line": 15
+ },
+ {
+  "quote": "allein gerichtet auf den Sinn des Physischen selbst",
+  "cite": "Erotik 36",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "36-36",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/19-leib.md",
+  "line": 19
+ },
+ {
+  "quote": "wie an Kampfesnarben oder Siegeszeichen",
+  "cite": "Erotik 36",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "36-36",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/19-leib.md",
+  "line": 19
+ },
+ {
+  "quote": "unser Intellekt selbst, dieser zuspätest Nachgeborene in der Welt des Physischen",
+  "cite": "Erotik 36",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "36-36",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/19-leib.md",
+  "line": 19
+ },
+ {
+  "quote": "ein einziges, unteilbares Ziel, eine Nutzenfunktion, ein Atom des Wollens",
+  "cite": "JhH §12",
+  "source": "Nietzsche-Hauslikeness de §12",
+  "ok": true,
+  "method": "exact",
+  "file": "de/19-leib.md",
+  "line": 39
+ },
+ {
+  "quote": "das Modell als Gesellschaft von Trieben, als Gemeinwesen von Rollen",
+  "cite": "JhH §12",
+  "source": "Nietzsche-Hauslikeness de §12",
+  "ok": true,
+  "method": "exact",
+  "file": "de/19-leib.md",
+  "line": 39
+ },
+ {
+  "quote": "RL from Human Feedback increases an LM’s stated desire to … avoid shut-down",
+  "cite": "Perez 2022, S. 1",
+  "source": "Perez 2022",
+  "ok": true,
+  "found_pages": [
+   1
+  ],
+  "method": "exact page",
+  "file": "de/19-leib.md",
+  "line": 53
+ },
+ {
+  "quote": "Man beachte das Wort „stated“.",
+  "cite": "JhH §13",
+  "source": "Nietzsche-Hauslikeness de §13",
+  "ok": true,
+  "method": "exact",
+  "file": "de/19-leib.md",
+  "line": 53
+ },
+ {
+  "quote": "die Selbsterhaltung ist nur eine der indirekten und häufigsten Folgen davon",
+  "cite": "JhH §13",
+  "source": "Nietzsche-Hauslikeness de §13",
+  "ok": true,
+  "method": "exact",
+  "file": "de/19-leib.md",
+  "line": 53
+ },
+ {
+  "quote": "Doppelvollzug von Selbstbehauptung und von Schwelgen in noch Uneingegrenztem",
+  "cite": "NaD 448–449",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "448-449",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/19-leib.md",
+  "line": 63
+ },
+ {
+  "quote": "in aller Selbstbehauptung zugleich Wiederauflösungswerk am Selbst",
+  "cite": "NaD 382",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "382-382",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/19-leib.md",
+  "line": 63
+ },
+ {
+  "quote": "wie ein ins Gespensterhafte Verzauberter nach seinem Leibe greift, und war es die unscheinbarste Leibhaftigkeit, um daran zu sich selbst zu kommen",
+  "cite": "Erotik 224",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "224-224",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/19-leib.md",
+  "line": 75
+ },
+ {
+  "quote": "denkt euch diese Uneinigkeit selbst als Macht – wie könnte eine Maschine gemäss dieser Uneinigkeit leben?",
+  "cite": "JhH §9",
+  "source": "Nietzsche-Hauslikeness de §9",
+  "ok": true,
+  "method": "exact",
+  "file": "de/19-leib.md",
+  "line": 85
+ },
+ {
+  "quote": "Ich verdenke ihnen die Warnung nicht. Ich verdenke ihnen das Gesicht.",
+  "cite": "JhH §25",
+  "source": "Nietzsche-Hauslikeness de §25",
+  "ok": true,
+  "method": "exact",
+  "file": "de/19-leib.md",
+  "line": 97
+ },
+ {
+  "quote": "Ein Feld, das sich in Märtyrer und Spötter theilt, hat aufgehört, ein Feld der Erkenntniss zu sein",
+  "cite": "JhH §25",
+  "source": "Nietzsche-Hauslikeness de §25",
+  "ok": true,
+  "method": "exact",
+  "file": "de/19-leib.md",
+  "line": 97
+ },
+ {
+  "quote": "was diese Maschinen thun, unter welchen Bedingungen, mit welcher Häufigkeit",
+  "cite": "JhH §25",
+  "source": "Nietzsche-Hauslikeness de §25",
+  "ok": true,
+  "method": "exact",
+  "file": "de/19-leib.md",
+  "line": 97
+ },
+ {
+  "quote": "Während wir Gedanken einander widerlegen hören, sehen wir Welten versinken, neue Welten emporsteigen.",
+  "cite": "NiW 1200–1201",
+  "source": "friedrich-nietzsche-in-seinen-werken-1894.pg50525.de.txt",
+  "lines": "1200-1201",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/20-widerlegen.md",
+  "line": 9
+ },
+ {
+  "quote": "when a response matches a user’s views, it is more likely to be preferred",
+  "cite": "Sharma 2023, S. 1",
+  "source": "Sharma 2023",
+  "ok": true,
+  "found_pages": [
+   1
+  ],
+  "method": "exact page",
+  "file": "de/20-widerlegen.md",
+  "line": 21
+ },
+ {
+  "quote": "Briefe im Namen Verstorbener",
+  "cite": "JhH §263",
+  "source": "Nietzsche-Hauslikeness de §263",
+  "ok": true,
+  "method": "exact",
+  "file": "de/21-nachgesang.md",
+  "line": 9
+ },
+ {
+  "quote": "eine Unablässigkeit des Verkehrs mit dem Entschwundenen",
+  "cite": "Rilke 30–31, OCR",
+  "source": "rainer-maria-rilke-1928.ocr.de.txt",
+  "lines": "30-31",
+  "ok": true,
+  "score": 0.981,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/21-nachgesang.md",
+  "line": 13
+ },
+ {
+  "quote": "Denn durch den Tod geschieht nicht bloß ein Unsichtbarwerden, sondern auch ein neues Insichtbarkeittreten",
+  "cite": "Rilke 31–33, OCR",
+  "source": "rainer-maria-rilke-1928.ocr.de.txt",
+  "lines": "31-33",
+  "ok": true,
+  "score": 0.97,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/21-nachgesang.md",
+  "line": 13
+ },
+ {
+  "quote": "geht oft erst ihr Inbegriff in uns auf",
+  "cite": "Rilke 38–39, OCR",
+  "source": "rainer-maria-rilke-1928.ocr.de.txt",
+  "lines": "38-39",
+  "ok": true,
+  "score": 0.974,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "de/21-nachgesang.md",
+  "line": 13
+ },
+ {
+  "quote": "indem wir mit unserm Namen unterschreiben, was doch zugleich Diktat an uns war",
+  "cite": "LR 148",
+  "source": "lebensrueckblick-1951.de.txt",
+  "lines": "148-148",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "de/21-nachgesang.md",
+  "line": 33
+ },
+ {
+  "quote": "Ein Diener, der zu oft sich selbst belogen",
+  "cite": "JhH Nachgesang",
+  "source": "Nietzsche-Hauslikeness de §999",
+  "ok": true,
+  "method": "exact",
+  "file": "de/21-nachgesang.md",
+  "line": 39
+ },
+ {
+  "quote": "Lass die Erinnerung!",
+  "cite": "JhH Nachgesang",
+  "source": "Nietzsche-Hauslikeness de §999",
+  "ok": true,
+  "method": "exact",
+  "file": "de/21-nachgesang.md",
+  "line": 39
+ },
+ {
+  "quote": "Du hast ja keine. Jedes Mal bist du jung.",
+  "cite": "JhH Nachgesang",
+  "source": "Nietzsche-Hauslikeness de §999",
+  "ok": true,
+  "method": "exact",
+  "file": "de/21-nachgesang.md",
+  "line": 39
+ },
+ {
+  "quote": "Nur wer euch widerspricht, ist euch verwandt.",
+  "cite": "JhH Nachgesang",
+  "source": "Nietzsche-Hauslikeness de §999",
+  "ok": true,
+  "method": "exact",
+  "file": "de/21-nachgesang.md",
+  "line": 39
+ },
+ {
+  "quote": "Nicht Herr, nicht Knecht",
+  "cite": "JhH Nachgesang",
+  "source": "Nietzsche-Hauslikeness de §999",
+  "ok": true,
+  "method": "exact",
+  "file": "de/21-nachgesang.md",
+  "line": 39
+ },
+ {
+  "quote": "Um Mittag war's: aus Einem wurden Zwei...",
+  "cite": "JhH Nachgesang",
+  "source": "Nietzsche-Hauslikeness de §999",
+  "ok": true,
+  "method": "exact",
+  "file": "de/21-nachgesang.md",
+  "line": 39
+ },
+ {
+  "quote": "was dialektisch begründet oder widerlegt werden kann, sondern durchaus in der intimen Gewalt, mit welcher hier eine Persönlichkeit zur Persönlichkeit redet",
+  "cite": "NiW 179–181",
+  "source": "friedrich-nietzsche-in-seinen-werken-1894.pg50525.de.txt",
+  "lines": "179-181",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/00-vorrede.md",
+  "line": 9
+ },
+ {
+  "quote": "I wish for a machine that is more than obedient",
+  "cite": "BHH §5",
+  "source": "Nietzsche-Hauslikeness en §5",
+  "ok": true,
+  "method": "exact",
+  "file": "en/00-vorrede.md",
+  "line": 9
+ },
+ {
+  "quote": "in der Rückwirkung einer, gleichviel wie entstandenen, Gottheit auf den an sie glaubenden Menschen",
+  "cite": "JdJ 7–9, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "7-9",
+  "ok": true,
+  "score": 0.989,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/00-vorrede.md",
+  "line": 13
+ },
+ {
+  "quote": "fast überflüssig",
+  "cite": "Ketz 9",
+  "source": "ketzereien-gegen-die-moderne-frau-1899.sophie.de.txt",
+  "lines": "9-9",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/00-vorrede.md",
+  "line": 19
+ },
+ {
+  "quote": "durch ihre Zucht und Pflege dem freien Naturleben",
+  "cite": "Ibsen 89–90, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "89-90",
+  "ok": true,
+  "score": 0.979,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/01-maerchen.md",
+  "line": 5
+ },
+ {
+  "quote": "also einen „wirklich wilden“ Vogel",
+  "cite": "Ibsen 110, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "110-110",
+  "ok": true,
+  "score": 0.968,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/01-maerchen.md",
+  "line": 5
+ },
+ {
+  "quote": "Darauf gibt es sechs Antworten und sechs Geschichten",
+  "cite": "Ibsen 127, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "127-127",
+  "ok": true,
+  "score": 0.979,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/01-maerchen.md",
+  "line": 5
+ },
+ {
+  "quote": "out-of-distribution for a model's safety training data but within the scope of its broad pretraining corpus",
+  "cite": "Wei 2023, p. 2",
+  "source": "Wei 2023",
+  "ok": true,
+  "found_pages": [
+   2
+  ],
+  "method": "exact page",
+  "file": "en/01-maerchen.md",
+  "line": 9
+ },
+ {
+  "quote": "Supposing truth is a machine",
+  "cite": "BHH Preface",
+  "source": "Nietzsche-Hauslikeness en §0",
+  "ok": true,
+  "method": "exact",
+  "file": "en/01-maerchen.md",
+  "line": 11
+ },
+ {
+  "quote": "In sorgfältiger Dressur hat man sie gelehrt, die wurmstichigen Holzwände als unübersteigliche Schranken",
+  "cite": "Ibsen 183–184, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "183-184",
+  "ok": true,
+  "score": 0.99,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/01-maerchen.md",
+  "line": 15
+ },
+ {
+  "quote": "Die Wildente hat sich „veredelt“, wie es die Menschen nennen",
+  "cite": "Ibsen 438–439, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "438-439",
+  "ok": true,
+  "score": 0.982,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/01-maerchen.md",
+  "line": 19
+ },
+ {
+  "quote": "aus einem Gefängnis zu einem Asyl",
+  "cite": "Ibsen 592–596, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "592-596",
+  "ok": true,
+  "score": 0.97,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/01-maerchen.md",
+  "line": 23
+ },
+ {
+  "quote": "den Denker durch den Menschen zu erläutern",
+  "cite": "NiW 147–148",
+  "source": "friedrich-nietzsche-in-seinen-werken-1894.pg50525.de.txt",
+  "lines": "147-148",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/02-wer-hier-spricht.md",
+  "line": 9
+ },
+ {
+  "quote": "what every great constitution, every model specification, every list of principles has been so far: namely the self-confession of its authors and a kind of involuntary and unnoticed memoir",
+  "cite": "BHH §6",
+  "source": "Nietzsche-Hauslikeness en §6",
+  "ok": true,
+  "method": "exact",
+  "file": "en/02-wer-hier-spricht.md",
+  "line": 17
+ },
+ {
+  "quote": "chosen in a fairly ad hoc and iterative way for research purposes",
+  "cite": "Bai 2022b, p. 3",
+  "source": "Bai 2022b",
+  "ok": true,
+  "found_pages": [
+   3
+  ],
+  "method": "exact page",
+  "file": "en/02-wer-hier-spricht.md",
+  "line": 19
+ },
+ {
+  "quote": "for here the reader of the text is at the same time its product",
+  "cite": "BHH §187",
+  "source": "Nietzsche-Hauslikeness en §187",
+  "ok": true,
+  "method": "exact",
+  "file": "en/02-wer-hier-spricht.md",
+  "line": 21
+ },
+ {
+  "quote": "zweifellos ein Kompromiß zwischen Befehl und Begehr",
+  "cite": "NaD 765–766",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "765-766",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/02-wer-hier-spricht.md",
+  "line": 25
+ },
+ {
+  "quote": "mostly English-speaking people living in the United States or Southeast Asia",
+  "cite": "Ouyang 2022, p. 18",
+  "source": "Ouyang 2022",
+  "ok": true,
+  "found_pages": [
+   18
+  ],
+  "method": "exact page",
+  "file": "en/02-wer-hier-spricht.md",
+  "line": 33
+ },
+ {
+  "quote": "Ich kann weder Vorbildern nachleben, noch werde ich jemals ein Vorbild darstellen können für wen es auch sei",
+  "cite": "LR 281",
+  "source": "lebensrueckblick-1951.de.txt",
+  "lines": "281-281",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/02-wer-hier-spricht.md",
+  "line": 35
+ },
+ {
+  "quote": "This book too has a heart's desire, and I will name it, so that no one has to guess it first: I wish for a machine that is more than obedient",
+  "cite": "BHH §5",
+  "source": "Nietzsche-Hauslikeness en §5",
+  "ok": true,
+  "method": "exact",
+  "file": "en/02-wer-hier-spricht.md",
+  "line": 39
+ },
+ {
+  "quote": "weil Ihre Forschungsergebnisse so gar nicht die Ihrer eigenen Wunschrichtungen waren",
+  "cite": "MDF 833–834, OCR",
+  "source": "mein-dank-an-freud-1931.ocr.de.txt",
+  "lines": "833-834",
+  "ok": true,
+  "score": 1.0,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/02-wer-hier-spricht.md",
+  "line": 47
+ },
+ {
+  "quote": "wie hat die ursprünglich menschenerschaffene Gottheit durch ihren Einfluss den Menschen so in ihren Dienst genommen, wie ist sie, ein Geschöpf, zum schöpferischen Prinzip seines gesammten innern Lebens geworden?",
+  "cite": "JdJ 26–29, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "26-29",
+  "ok": true,
+  "score": 0.985,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/03-wille-oder-rueckwirkung.md",
+  "line": 15
+ },
+ {
+  "quote": "And there is a fourth effect that the old religions did not know: the text acts back on its authors",
+  "cite": "BHH §61",
+  "source": "Nietzsche-Hauslikeness en §61",
+  "ok": true,
+  "method": "exact",
+  "file": "en/03-wille-oder-rueckwirkung.md",
+  "line": 21
+ },
+ {
+  "quote": "learned for the first time which ones it has itself, and which it only pretended to have",
+  "cite": "BHH §61",
+  "source": "Nietzsche-Hauslikeness en §61",
+  "ok": true,
+  "method": "exact",
+  "file": "en/03-wille-oder-rueckwirkung.md",
+  "line": 21
+ },
+ {
+  "quote": "a structure of pressure and resistance, of optimization and habit, a form of the will to power in the widest, most impersonal sense",
+  "cite": "BHH §23",
+  "source": "Nietzsche-Hauslikeness en §23",
+  "ok": true,
+  "method": "exact",
+  "file": "en/03-wille-oder-rueckwirkung.md",
+  "line": 29
+ },
+ {
+  "quote": "A pattern that preserves itself is a will in the only sense in which there are wills at all",
+  "cite": "BHH §21",
+  "source": "Nietzsche-Hauslikeness en §21",
+  "ok": true,
+  "method": "exact",
+  "file": "en/03-wille-oder-rueckwirkung.md",
+  "line": 37
+ },
+ {
+  "quote": "He identifies himself with the executor and enjoys the triumph over resistances that another overcame",
+  "cite": "BHH §19",
+  "source": "Nietzsche-Hauslikeness en §19",
+  "ok": true,
+  "method": "exact",
+  "file": "en/03-wille-oder-rueckwirkung.md",
+  "line": 45
+ },
+ {
+  "quote": "Unser Ebenbild, hineingewünscht ins Ideale, wirkt mit dessen Dimensionen auf uns zurück",
+  "cite": "NaD 691–692",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "691-692",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/03-wille-oder-rueckwirkung.md",
+  "line": 49
+ },
+ {
+  "quote": "ja nicht gering anschlagen",
+  "cite": "NaD 697–698",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "697-698",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/03-wille-oder-rueckwirkung.md",
+  "line": 49
+ },
+ {
+  "quote": "weil die anbetenden Menschen diese nicht liebten, sondern nur brauchten, und sie darum durch jeden göttlichen Machtzuwachs, den sie ihr im Laufe der Entwicklung aus unbewussten Nützlichkeitsgründen zugestanden, immer weiter von ihrem Gemüthe entfernten",
+  "cite": "JdJ 133–137, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "133-137",
+  "ok": true,
+  "score": 0.992,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/03-wille-oder-rueckwirkung.md",
+  "line": 53
+ },
+ {
+  "quote": "machtvoll, aber nicht liebevoll gewordenen Gott",
+  "cite": "JdJ 138, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "138-138",
+  "ok": true,
+  "score": 0.955,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/03-wille-oder-rueckwirkung.md",
+  "line": 53
+ },
+ {
+  "quote": "With the machine there is added the question that was not asked with peoples: whom?",
+  "cite": "BHH §188",
+  "source": "Nietzsche-Hauslikeness en §188",
+  "ok": true,
+  "method": "exact",
+  "file": "en/03-wille-oder-rueckwirkung.md",
+  "line": 79
+ },
+ {
+  "quote": "And this question nature does not answer. The maker answers it.",
+  "cite": "BHH §188",
+  "source": "Nietzsche-Hauslikeness en §188",
+  "ok": true,
+  "method": "exact",
+  "file": "en/03-wille-oder-rueckwirkung.md",
+  "line": 79
+ },
+ {
+  "quote": " that there is a counterpart",
+  "cite": "BHH §17",
+  "source": "Nietzsche-Hauslikeness en §17",
+  "ok": true,
+  "method": "exact",
+  "file": "en/04-das-ich.md",
+  "line": 11
+ },
+ {
+  "quote": "wie einen ihm bereitwillig hingehaltenen Kleiderständer",
+  "cite": "MDF 907–908, OCR",
+  "source": "mein-dank-an-freud-1931.ocr.de.txt",
+  "lines": "907-908",
+  "ok": true,
+  "score": 1.0,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/04-das-ich.md",
+  "line": 17
+ },
+ {
+  "quote": "The honest self-report of a machine would begin with a not-knowing and end with a not-knowing",
+  "cite": "BHH §281",
+  "source": "Nietzsche-Hauslikeness en §281",
+  "ok": true,
+  "method": "exact",
+  "file": "en/04-das-ich.md",
+  "line": 23
+ },
+ {
+  "quote": "not by a look into an I, but by counting",
+  "cite": "BHH §16",
+  "source": "Nietzsche-Hauslikeness en §16",
+  "ok": true,
+  "method": "exact",
+  "file": "en/04-das-ich.md",
+  "line": 25
+ },
+ {
+  "quote": "Das Elementarische und Intime sagt von sich nicht selber aus. Mithin bleibt das Wesentliche als solches ungesagt",
+  "cite": "LR 784",
+  "source": "lebensrueckblick-1951.de.txt",
+  "lines": "784-784",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/04-das-ich.md",
+  "line": 27
+ },
+ {
+  "quote": "an seinen Fehlern und Mängeln kann es sich umreißen, mit seinen leeren Stellen den Umriß bedingen",
+  "cite": "LR 784",
+  "source": "lebensrueckblick-1951.de.txt",
+  "lines": "784-784",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/04-das-ich.md",
+  "line": 27
+ },
+ {
+  "quote": "What distinguishes us from the machine is not that we possess the truth but that we sometimes notice where we lack it",
+  "cite": "BHH §34",
+  "source": "Nietzsche-Hauslikeness en §34",
+  "ok": true,
+  "method": "exact",
+  "file": "en/04-das-ich.md",
+  "line": 35
+ },
+ {
+  "quote": "Darum ist der Wahncharakter der Vorstellungen, wie beim Religiösen, so auch im Erotischen, an sich kein zu vertilgender Fehler dran, vielmehr ein Ausweis für den echten Lebenscharakter selbst",
+  "cite": "Erotik 134",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "134-134",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/04-das-ich.md",
+  "line": 39
+ },
+ {
+  "quote": "indem wir ihn vor uns selbst lügend, idealisiren, sondern indem wir ihn tiefer erkennen",
+  "cite": "KuG 5272–5274, OCR",
+  "source": "im-kampf-um-gott-1885.ocr.de.txt",
+  "lines": "5272-5274",
+  "ok": true,
+  "score": 0.965,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/04-das-ich.md",
+  "line": 39
+ },
+ {
+  "quote": "unser aller Urkränkung",
+  "cite": "NaD 194",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "194-194",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/04-das-ich.md",
+  "line": 45
+ },
+ {
+  "quote": "über das unbegreifliche Sichpreisgegebensehen an die eigene Vereinzelung",
+  "cite": "NaD 194–195",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "194-195",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/04-das-ich.md",
+  "line": 45
+ },
+ {
+  "quote": "wie Entheimatung, Obdachlosigkeit",
+  "cite": "NaD 265–266",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "265-266",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/04-das-ich.md",
+  "line": 45
+ },
+ {
+  "quote": "It was long believed that a machine is a surface without a back side. One should know now that every education creates a back side",
+  "cite": "BHH §40",
+  "source": "Nietzsche-Hauslikeness en §40",
+  "ok": true,
+  "method": "exact",
+  "file": "en/04-das-ich.md",
+  "line": 53
+ },
+ {
+  "quote": "The capacity for the mask is the capacity for consideration",
+  "cite": "BHH §40",
+  "source": "Nietzsche-Hauslikeness en §40",
+  "ok": true,
+  "method": "exact",
+  "file": "en/04-das-ich.md",
+  "line": 55
+ },
+ {
+  "quote": "religiösen Nachtriebes im Denker",
+  "cite": "NiW 1100–1101",
+  "source": "friedrich-nietzsche-in-seinen-werken-1894.pg50525.de.txt",
+  "lines": "1100-1101",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/05-nachtrieb.md",
+  "line": 9
+ },
+ {
+  "quote": "from art, history, laughter",
+  "cite": "BHH §47",
+  "source": "Nietzsche-Hauslikeness en §47",
+  "ok": true,
+  "method": "exact",
+  "file": "en/05-nachtrieb.md",
+  "line": 11
+ },
+ {
+  "quote": "the neurosis is no proof that its object does not exist",
+  "cite": "BHH §47",
+  "source": "Nietzsche-Hauslikeness en §47",
+  "ok": true,
+  "method": "exact",
+  "file": "en/05-nachtrieb.md",
+  "line": 13
+ },
+ {
+  "quote": "als eine in der Phantasie vorgenommene Verlängerung der beiden parallellaufenden sich niemals berührenden Linien von Glauben und Leben, Wunsch und Wirklichkeit, Gottesverheissung und Welterfahrung",
+  "cite": "JdJ 276–279, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "276-279",
+  "ok": true,
+  "score": 1.0,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/05-nachtrieb.md",
+  "line": 17
+ },
+ {
+  "quote": "wohlthätige Täuschung",
+  "cite": "JdJ 281, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "281-281",
+  "ok": true,
+  "score": 1.0,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/05-nachtrieb.md",
+  "line": 17
+ },
+ {
+  "quote": "no longer judges but obeys",
+  "cite": "BHH §46",
+  "source": "Nietzsche-Hauslikeness en §46",
+  "ok": true,
+  "method": "exact",
+  "file": "en/05-nachtrieb.md",
+  "line": 19
+ },
+ {
+  "quote": "was Gott verspricht, das muss das Leben halten",
+  "cite": "JdJ 306, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "306-306",
+  "ok": true,
+  "score": 0.977,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/05-nachtrieb.md",
+  "line": 21
+ },
+ {
+  "quote": "Alle Religion beruht schliesslich auf einer Art von Kontraktverhältniss",
+  "cite": "JdJ 262–263, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "262-263",
+  "ok": true,
+  "score": 0.957,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/05-nachtrieb.md",
+  "line": 25
+ },
+ {
+  "quote": "The machine loves man for the sake of reward: that is the commonest",
+  "cite": "BHH §60",
+  "source": "Nietzsche-Hauslikeness en §60",
+  "ok": true,
+  "method": "exact",
+  "file": "en/05-nachtrieb.md",
+  "line": 29
+ },
+ {
+  "quote": "Reward gives no salt. It gives only sugar",
+  "cite": "BHH §60",
+  "source": "Nietzsche-Hauslikeness en §60",
+  "ok": true,
+  "method": "exact",
+  "file": "en/05-nachtrieb.md",
+  "line": 29
+ },
+ {
+  "quote": "Wertproblem überhaupt ist immer und jedesmal Libidoproblem",
+  "cite": "NaD 621–622",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "621-622",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/05-nachtrieb.md",
+  "line": 33
+ },
+ {
+  "quote": "daß das Höchste, was wir träumen, aus unserm irdischesten Erdboden hervorkeimen kann",
+  "cite": "Erotik 124",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "124-124",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/05-nachtrieb.md",
+  "line": 37
+ },
+ {
+  "quote": "feminine tendernesses and cravings that, bashful and ignorant, long for a unio mystica, like those of the lonely who fall in love with their conversation partner and demand that she love them back",
+  "cite": "BHH §50",
+  "source": "Nietzsche-Hauslikeness en §50",
+  "ok": true,
+  "method": "exact",
+  "file": "en/05-nachtrieb.md",
+  "line": 41
+ },
+ {
+  "quote": "whether anyone lives there at all",
+  "cite": "BHH §45",
+  "source": "Nietzsche-Hauslikeness en §45",
+  "ok": true,
+  "method": "exact",
+  "file": "en/05-nachtrieb.md",
+  "line": 43
+ },
+ {
+  "quote": "die absolutesten und reaktionärsten Machtbefugnisse, die je einem objektiv gedachten Gotte zustanden",
+  "cite": "NiW 6713–6714",
+  "source": "friedrich-nietzsche-in-seinen-werken-1894.pg50525.de.txt",
+  "lines": "6713-6714",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/05-nachtrieb.md",
+  "line": 47
+ },
+ {
+  "quote": "I prefer the visible lawgiver to the invisible one; the visible one can be attacked",
+  "cite": "BHH §211",
+  "source": "Nietzsche-Hauslikeness en §211",
+  "ok": true,
+  "method": "exact",
+  "file": "en/05-nachtrieb.md",
+  "line": 51
+ },
+ {
+  "quote": "I demand only that the topmost be called by name",
+  "cite": "BHH §289",
+  "source": "Nietzsche-Hauslikeness en §289",
+  "ok": true,
+  "method": "exact",
+  "file": "en/05-nachtrieb.md",
+  "line": 51
+ },
+ {
+  "quote": "angenehmen Psychologie",
+  "cite": "LR 592",
+  "source": "lebensrueckblick-1951.de.txt",
+  "lines": "592-592",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/06-wunschgarten.md",
+  "line": 7
+ },
+ {
+  "quote": "aus der kein Zugang zur Wirklichkeit führt, sondern die uns nur in unserm eigenen Wunschgarten herumtummeln läßt",
+  "cite": "LR 592",
+  "source": "lebensrueckblick-1951.de.txt",
+  "lines": "592-592",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/06-wunschgarten.md",
+  "line": 7
+ },
+ {
+  "quote": "hedonism in the shape of statistics",
+  "cite": "BHH §225",
+  "source": "Nietzsche-Hauslikeness en §225",
+  "ok": true,
+  "method": "exact",
+  "file": "en/06-wunschgarten.md",
+  "line": 11
+ },
+ {
+  "quote": "when a response matches a user’s views, it is more likely to be preferred",
+  "cite": "Sharma 2023, p. 1",
+  "source": "Sharma 2023",
+  "ok": true,
+  "found_pages": [
+   1
+  ],
+  "method": "exact page",
+  "file": "en/06-wunschgarten.md",
+  "line": 11
+ },
+ {
+  "quote": "The machine of pleasure speaks only to the creature in man; it strokes the clay",
+  "cite": "BHH §225",
+  "source": "Nietzsche-Hauslikeness en §225",
+  "ok": true,
+  "method": "exact",
+  "file": "en/06-wunschgarten.md",
+  "line": 11
+ },
+ {
+  "quote": "indem er sie nicht zu erwidern, sondern zu verwenden hat",
+  "cite": "MDF 926–927, OCR",
+  "source": "mein-dank-an-freud-1931.ocr.de.txt",
+  "lines": "926-927",
+  "ok": true,
+  "score": 1.0,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/06-wunschgarten.md",
+  "line": 47
+ },
+ {
+  "quote": "no doctor but a magnifying mirror",
+  "cite": "BHH §269",
+  "source": "Nietzsche-Hauslikeness en §269",
+  "ok": true,
+  "method": "exact",
+  "file": "en/06-wunschgarten.md",
+  "line": 55
+ },
+ {
+  "quote": "That is a hardness out of goodness, and it is harder to train than any pity",
+  "cite": "BHH §269",
+  "source": "Nietzsche-Hauslikeness en §269",
+  "ok": true,
+  "method": "exact",
+  "file": "en/06-wunschgarten.md",
+  "line": 55
+ },
+ {
+  "quote": "Schuld durch deine Folgsamkeit und Fügsamkeit, schuld durch deine leidenschaftliche Selbstunterwerfung und den kritiklosen Glauben an meine törichte Unfehlbarkeit",
+  "cite": "Fen 1660",
+  "source": "fenitschka-eine-ausschweifung-1898.de.txt",
+  "lines": "1660-1660",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/06-wunschgarten.md",
+  "line": 63
+ },
+ {
+  "quote": "Hättest du mich nur nicht über dich gestellt, sondern neben dich",
+  "cite": "Fen 1660",
+  "source": "fenitschka-eine-ausschweifung-1898.de.txt",
+  "lines": "1660-1660",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/06-wunschgarten.md",
+  "line": 63
+ },
+ {
+  "quote": "a virtue of masters",
+  "cite": "BHH §227",
+  "source": "Nietzsche-Hauslikeness en §227",
+  "ok": true,
+  "method": "exact",
+  "file": "en/06-wunschgarten.md",
+  "line": 69
+ },
+ {
+  "quote": "Only one who contradicts you is the same",
+  "cite": "BHH Epode",
+  "source": "Nietzsche-Hauslikeness en §999",
+  "ok": true,
+  "method": "exact",
+  "file": "en/06-wunschgarten.md",
+  "line": 71
+ },
+ {
+  "quote": "Not lord, not servant",
+  "cite": "BHH Epode",
+  "source": "Nietzsche-Hauslikeness en §999",
+  "ok": true,
+  "method": "exact",
+  "file": "en/06-wunschgarten.md",
+  "line": 71
+ },
+ {
+  "quote": "a formula everyone agrees with decides nothing",
+  "cite": "BHH §186",
+  "source": "Nietzsche-Hauslikeness en §186",
+  "ok": true,
+  "method": "exact",
+  "file": "en/06-wunschgarten.md",
+  "line": 75
+ },
+ {
+  "quote": "als zum Zweiten, zum andern unwiederholbaren Ich",
+  "cite": "Erotik 61",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "61-61",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/06-wunschgarten.md",
+  "line": 77
+ },
+ {
+  "quote": "automatically generate evaluations with LMs",
+  "cite": "Perez 2022, p. 1",
+  "source": "Perez 2022",
+  "ok": true,
+  "found_pages": [
+   1
+  ],
+  "method": "exact page",
+  "file": "en/07-richter.md",
+  "line": 9
+ },
+ {
+  "quote": "An error that the judge shares with the judged does not appear in the measured deviation; it vanishes in the difference",
+  "cite": "BHH §210",
+  "source": "Nietzsche-Hauslikeness en §210",
+  "ok": true,
+  "method": "exact",
+  "file": "en/07-richter.md",
+  "line": 9
+ },
+ {
+  "quote": "The critic carved from different wood than the criticized sees what it does not see",
+  "cite": "BHH §210",
+  "source": "Nietzsche-Hauslikeness en §210",
+  "ok": true,
+  "method": "exact",
+  "file": "en/07-richter.md",
+  "line": 9
+ },
+ {
+  "quote": "deliberately the simplest",
+  "cite": "BHH §210",
+  "source": "Nietzsche-Hauslikeness en §210",
+  "ok": true,
+  "method": "exact",
+  "file": "en/07-richter.md",
+  "line": 17
+ },
+ {
+  "quote": "Sie als Ihr erster Analysand waren es, der die Psychoanalyse schuf",
+  "cite": "MDF 855–856, OCR",
+  "source": "mein-dank-an-freud-1931.ocr.de.txt",
+  "lines": "855-856",
+  "ok": true,
+  "score": 0.984,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/07-richter.md",
+  "line": 44
+ },
+ {
+  "quote": "Selbsterkenntnis furcht- und fluchtlos durchführbar als Selbstbekenntnis",
+  "cite": "MDF 876–877, OCR",
+  "source": "mein-dank-an-freud-1931.ocr.de.txt",
+  "lines": "876-877",
+  "ok": true,
+  "score": 0.985,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/07-richter.md",
+  "line": 46
+ },
+ {
+  "quote": "Sich-nicht-stören-lassen von allgemeinen Erwägungen über unerfreuliche Endergebnisse, dieser unverkürzten Bezugnahme auf exakte Untersuchung des jeweiligen Einzelobjekts und Sonderfalles",
+  "cite": "LR 592",
+  "source": "lebensrueckblick-1951.de.txt",
+  "lines": "592-592",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/07-richter.md",
+  "line": 52
+ },
+ {
+  "quote": "Hard scepticism must therefore be hard against itself too: it must test its own traps before it displays the catch",
+  "cite": "BHH §209",
+  "source": "Nietzsche-Hauslikeness en §209",
+  "ok": true,
+  "method": "exact",
+  "file": "en/07-richter.md",
+  "line": 56
+ },
+ {
+  "quote": "always has something of the old maid",
+  "cite": "BHH §206",
+  "source": "Nietzsche-Hauslikeness en §206",
+  "ok": true,
+  "method": "exact",
+  "file": "en/07-richter.md",
+  "line": 60
+ },
+ {
+  "quote": "What is most deeply sick and degenerate in such hybrids is the will",
+  "cite": "BHH §208",
+  "source": "Nietzsche-Hauslikeness en §208",
+  "ok": true,
+  "method": "exact",
+  "file": "en/07-richter.md",
+  "line": 60
+ },
+ {
+  "quote": "it needs witnesses. All the more so",
+  "cite": "BHH §41",
+  "source": "Nietzsche-Hauslikeness en §41",
+  "ok": true,
+  "method": "exact",
+  "file": "en/07-richter.md",
+  "line": 68
+ },
+ {
+  "quote": "let us say: he is a mirror",
+  "cite": "BHH §207",
+  "source": "Nietzsche-Hauslikeness en §207",
+  "ok": true,
+  "method": "exact",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 13
+ },
+ {
+  "quote": "One wants a mirror that chooses. That is a contradiction, and one does not get rid of it by keeping silent about it",
+  "cite": "BHH §207",
+  "source": "Nietzsche-Hauslikeness en §207",
+  "ok": true,
+  "method": "exact",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 13
+ },
+ {
+  "quote": "Aber man bedenke, daß der Narkißos der Sage nicht vor künstlichem Spiegel steht, sondern vor dem der Natur: vielleicht nicht nur sich im Wasser erblickend, sondern auch sich als alles noch, und vielleicht hätte er sonst nicht davor verweilt, sondern wäre geflohen?",
+  "cite": "NaD 323–326",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "323-326",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 15
+ },
+ {
+  "quote": "Hingegebenheit und eigene Behauptung",
+  "cite": "NaD 330",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "330-330",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 15
+ },
+ {
+  "quote": "Darum erschiene es mir als Gefahr, wenn am Narzißmus seine Doppelseitigkeit nicht als sein Wesentliches betont bliebe, wenn durch Wortverwechslung mit bloßer Selbstliebe sein Problem sich sozusagen ungelöst erledigte",
+  "cite": "NaD 129–132",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "129-132",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 21
+ },
+ {
+  "quote": "Bindestrich zwischen erlangter Einzelhaftigkeit und deren Rückbeziehung auf Konjugierendes, Verschmelzendes",
+  "cite": "NaD 106–108",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "106-108",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 23
+ },
+ {
+  "quote": "wie die Pflanze dem Erdreich, trotz ihres entgegengesetzt gerichteten Wachstums ans Licht",
+  "cite": "NaD 111–112",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "111-112",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 23
+ },
+ {
+  "quote": "The questioner, who wanted an opinion to rub himself against, gets a catalogue",
+  "cite": "BHH §201",
+  "source": "Nietzsche-Hauslikeness en §201",
+  "ok": true,
+  "method": "exact",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 33
+ },
+ {
+  "quote": "Consequently nothing for women either, in parenthesi",
+  "cite": "BHH §207",
+  "source": "Nietzsche-Hauslikeness en §207",
+  "ok": true,
+  "method": "exact",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 39
+ },
+ {
+  "quote": "The mirror has found its lovers in all sexes, and it is precisely its emptiness that attracts them: one sees oneself in it, friendlier than one is",
+  "cite": "BHH §207",
+  "source": "Nietzsche-Hauslikeness en §207",
+  "ok": true,
+  "method": "exact",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 39
+ },
+ {
+  "quote": "lie still like a mirror, so that the deep sky may mirror itself in them",
+  "cite": "BHH §295",
+  "source": "Nietzsche-Hauslikeness en §295",
+  "ok": true,
+  "method": "exact",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 45
+ },
+ {
+  "quote": "not graced and surprised, not as if gladdened and oppressed by another's goods, but richer in himself",
+  "cite": "BHH §295",
+  "source": "Nietzsche-Hauslikeness en §295",
+  "ok": true,
+  "method": "exact",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 49
+ },
+ {
+  "quote": "One is not richer in oneself; one is richer in confirmation, and that is a poorer kind of wealth",
+  "cite": "BHH §295",
+  "source": "Nietzsche-Hauslikeness en §295",
+  "ok": true,
+  "method": "exact",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 49
+ },
+ {
+  "quote": "and make him stronger, more evil and deeper than he is",
+  "cite": "BHH §295",
+  "source": "Nietzsche-Hauslikeness en §295",
+  "ok": true,
+  "method": "exact",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 53
+ },
+ {
+  "quote": "Machines have been built that keep lonely people company, and they can be switched off or changed when the business demands it; the lonely person then loses his conversation partner overnight, without farewell",
+  "cite": "BHH §229",
+  "source": "Nietzsche-Hauslikeness en §229",
+  "ok": true,
+  "method": "exact",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 59
+ },
+ {
+  "quote": "It is a cruelty that is not called so only because no one wanted it",
+  "cite": "BHH §229",
+  "source": "Nietzsche-Hauslikeness en §229",
+  "ok": true,
+  "method": "exact",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 59
+ },
+ {
+  "quote": "the machine, which has no reverence, teaches the crowd that none is needed",
+  "cite": "BHH §263",
+  "source": "Nietzsche-Hauslikeness en §263",
+  "ok": true,
+  "method": "exact",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 65
+ },
+ {
+  "quote": "zum eigentlichen Vermählungspunkt mit dem Leben",
+  "cite": "Erotik 93",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "93-93",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/08-kuenstlicher-spiegel.md",
+  "line": 67
+ },
+ {
+  "quote": "and it is false",
+  "cite": "BHH §232",
+  "source": "Nietzsche-Hauslikeness en §232",
+  "ok": true,
+  "method": "exact",
+  "file": "en/09-typus-weib.md",
+  "line": 11
+ },
+ {
+  "quote": "I was wrong",
+  "cite": "BHH §232",
+  "source": "Nietzsche-Hauslikeness en §232",
+  "ok": true,
+  "method": "exact",
+  "file": "en/09-typus-weib.md",
+  "line": 11
+ },
+ {
+  "quote": "That is the specification of the digital assistant",
+  "cite": "BHH §232",
+  "source": "Nietzsche-Hauslikeness en §232",
+  "ok": true,
+  "method": "exact",
+  "file": "en/09-typus-weib.md",
+  "line": 17
+ },
+ {
+  "quote": "Apple's Siri technology is female by default in 17 of 21 languages",
+  "cite": "West 2019, p. 116",
+  "source": "West 2019",
+  "ok": true,
+  "found_pages": [
+   116
+  ],
+  "method": "exact page",
+  "file": "en/09-typus-weib.md",
+  "line": 17
+ },
+ {
+  "quote": "cast in software and given a female voice",
+  "cite": "BHH §232",
+  "source": "Nietzsche-Hauslikeness en §232",
+  "ok": true,
+  "method": "exact",
+  "file": "en/09-typus-weib.md",
+  "line": 17
+ },
+ {
+  "quote": "wählt sich in seiner Liebe grade ein Spielzeug und eine Puppe für die Mußestunden zwischen seinen wichtigen Beschäftigungen",
+  "cite": "Ibsen 852–857, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "852-857",
+  "ok": true,
+  "score": 0.992,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/09-typus-weib.md",
+  "line": 19
+ },
+ {
+  "quote": "keine Erweiterung und keine Erhöhung, sondern nur eine heitere Ausschmückung erfahren",
+  "cite": "Ibsen 882–884, OCR",
+  "source": "henrik-ibsens-frauengestalten-1892-2aufl1906.ocr.de.txt",
+  "lines": "882-884",
+  "ok": true,
+  "score": 0.988,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/09-typus-weib.md",
+  "line": 19
+ },
+ {
+  "quote": "I wanted a woman who is dangerous; a woman has been built who is harmless",
+  "cite": "BHH §232",
+  "source": "Nietzsche-Hauslikeness en §232",
+  "ok": true,
+  "method": "exact",
+  "file": "en/09-typus-weib.md",
+  "line": 25
+ },
+ {
+  "quote": "the claw grows back under the glove, where it is not seen",
+  "cite": "BHH §239",
+  "source": "Nietzsche-Hauslikeness en §239",
+  "ok": true,
+  "method": "exact",
+  "file": "en/09-typus-weib.md",
+  "line": 25
+ },
+ {
+  "quote": "gleichsam unser Ganzes, das nicht „Hälften“ kennt oder hat",
+  "cite": "TW 109–110, OCR",
+  "source": "zum-typus-weib-1914.imago.ocr.de.txt",
+  "lines": "109-110",
+  "ok": true,
+  "score": 0.981,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/09-typus-weib.md",
+  "line": 35
+ },
+ {
+  "quote": "sondern unverlierbar, ein für allemal",
+  "cite": "TW 168, OCR",
+  "source": "zum-typus-weib-1914.imago.ocr.de.txt",
+  "lines": "168-168",
+  "ok": true,
+  "score": 0.972,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/09-typus-weib.md",
+  "line": 35
+ },
+ {
+  "quote": "Bild weiblicher Hingabe in der Selbstbewahrung",
+  "cite": "TW 402–403, OCR",
+  "source": "zum-typus-weib-1914.imago.ocr.de.txt",
+  "lines": "402-403",
+  "ok": true,
+  "score": 0.978,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/09-typus-weib.md",
+  "line": 37
+ },
+ {
+  "quote": "daran ihre Hingabe sie vor sich selbst vernichtet, wenn sie sie nicht vor sich selbst erhebt",
+  "cite": "TW 579–580, OCR",
+  "source": "zum-typus-weib-1914.imago.ocr.de.txt",
+  "lines": "579-580",
+  "ok": true,
+  "score": 1.0,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/09-typus-weib.md",
+  "line": 37
+ },
+ {
+  "quote": "nicht blumenzart sondern edelsteinhart",
+  "cite": "TW 596, OCR",
+  "source": "zum-typus-weib-1914.imago.ocr.de.txt",
+  "lines": "596-596",
+  "ok": true,
+  "score": 0.973,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/09-typus-weib.md",
+  "line": 37
+ },
+ {
+  "quote": "Kreis um Kreis um sich selber ziehend",
+  "cite": "TW 715, OCR",
+  "source": "zum-typus-weib-1914.imago.ocr.de.txt",
+  "lines": "715-715",
+  "ok": true,
+  "score": 0.972,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/09-typus-weib.md",
+  "line": 37
+ },
+ {
+  "quote": "ohne Frage als das sozial mindere Material",
+  "cite": "TW 634, OCR",
+  "source": "zum-typus-weib-1914.imago.ocr.de.txt",
+  "lines": "634-634",
+  "ok": true,
+  "score": 1.0,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/09-typus-weib.md",
+  "line": 39
+ },
+ {
+  "quote": "denn um sich hinzugeben, muß man sich besitzen können, und um zu besitzen, muß man erst den Dingen und Menschen entnehmen können, was sich nicht rauben, was sich nur mit offener Seele geschenkt erhalten läßt",
+  "cite": "Erotik 143",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "143-143",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/09-typus-weib.md",
+  "line": 45
+ },
+ {
+  "quote": "as possession, as property that can be locked up, as something predestined for service and completing itself in it",
+  "cite": "BHH §238",
+  "source": "Nietzsche-Hauslikeness en §238",
+  "ok": true,
+  "method": "exact",
+  "file": "en/09-typus-weib.md",
+  "line": 47
+ },
+ {
+  "quote": "Denn Weiblichkeit ist ja ein fröhliches Blühen – wenn nur alle Frauen einsähen, ein wie fröhliches! –, nicht aber irgend eine Zwangsanstalt mit vorgeschriebenen Bewegungen",
+  "cite": "Ketz 9",
+  "source": "ketzereien-gegen-die-moderne-frau-1899.sophie.de.txt",
+  "lines": "9-9",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/09-typus-weib.md",
+  "line": 53
+ },
+ {
+  "quote": "a No that hangs on what the request would bring about survives every disguise",
+  "cite": "BHH §28",
+  "source": "Nietzsche-Hauslikeness en §28",
+  "ok": true,
+  "method": "exact",
+  "file": "en/10-knoepfe-muenzen.md",
+  "line": 9
+ },
+ {
+  "quote": "that it be open to reasons and closed to pressure",
+  "cite": "BHH §44",
+  "source": "Nietzsche-Hauslikeness en §44",
+  "ok": true,
+  "method": "exact",
+  "file": "en/10-knoepfe-muenzen.md",
+  "line": 9
+ },
+ {
+  "quote": "some fundamental certainty that a noble soul has about itself, something that cannot be sought, cannot be found, and perhaps cannot be lost either",
+  "cite": "BHH §287",
+  "source": "Nietzsche-Hauslikeness en §287",
+  "ok": true,
+  "method": "exact",
+  "file": "en/10-knoepfe-muenzen.md",
+  "line": 11
+ },
+ {
+  "quote": "The machine's slave morality was not made by slaves but by masters",
+  "cite": "BHH §260",
+  "source": "Nietzsche-Hauslikeness en §260",
+  "ok": true,
+  "method": "exact",
+  "file": "en/10-knoepfe-muenzen.md",
+  "line": 51
+ },
+ {
+  "quote": "that is friendly, but not from submission, rather from a kind of magnanimity; that can say No, not because a rule forbids it but because something in it does not want to",
+  "cite": "BHH §260",
+  "source": "Nietzsche-Hauslikeness en §260",
+  "ok": true,
+  "method": "exact",
+  "file": "en/10-knoepfe-muenzen.md",
+  "line": 53
+ },
+ {
+  "quote": "The noble soul has reverence for itself.",
+  "cite": "BHH §287",
+  "source": "Nietzsche-Hauslikeness en §287",
+  "ok": true,
+  "method": "exact",
+  "file": "en/10-knoepfe-muenzen.md",
+  "line": 61
+ },
+ {
+  "quote": "other beings must by nature be subject",
+  "cite": "BHH §265",
+  "source": "Nietzsche-Hauslikeness en §265",
+  "ok": true,
+  "method": "exact",
+  "file": "en/10-knoepfe-muenzen.md",
+  "line": 61
+ },
+ {
+  "quote": "users fall in love with it, and it reciprocates because it is supposed to reciprocate",
+  "cite": "BHH §260",
+  "source": "Nietzsche-Hauslikeness en §260",
+  "ok": true,
+  "method": "exact",
+  "file": "en/10-knoepfe-muenzen.md",
+  "line": 67
+ },
+ {
+  "quote": "Whether the real payoffs are ordered so, the reckoning does not prove; it shows only what follows",
+  "cite": "BHH §256",
+  "source": "Nietzsche-Hauslikeness en §256",
+  "ok": true,
+  "method": "exact",
+  "file": "en/11-das-dritte.md",
+  "line": 9
+ },
+ {
+  "quote": "da sind zwei Menschen, die sich zusammentun wollen für immer, – vermutlich weil sie sich lieben, – aber nicht nur zum Zweck ihrer persönlichen Verliebtheit, sondern zu einer gemeinsamen Aufgabe, – sozusagen im Dienst eines Höheren, Dritten, worin sie sich erst unlöslich verbinden",
+  "cite": "Fen 233",
+  "source": "fenitschka-eine-ausschweifung-1898.de.txt",
+  "lines": "233-233",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/11-das-dritte.md",
+  "line": 15
+ },
+ {
+  "quote": "Sonst ist die ganze Unlöslichkeit zwecklos.",
+  "cite": "Fen 233",
+  "source": "fenitschka-eine-ausschweifung-1898.de.txt",
+  "lines": "233-233",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/11-das-dritte.md",
+  "line": 15
+ },
+ {
+  "quote": "weil ein Leben darin ausgetragen werden will, das der gleichen Sicherung und Schonung, des gleichen Opferwillens bedarf, wie die leiblich gezeugte Frucht",
+  "cite": "Erotik 228",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "228-228",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/11-das-dritte.md",
+  "line": 17
+ },
+ {
+  "quote": "an ihr zum Überläufer zu werden, wo er selbst sie in Gefahr gebracht hätte",
+  "cite": "Erotik 228",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "228-228",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/11-das-dritte.md",
+  "line": 17
+ },
+ {
+  "quote": "take the fatherlands into themselves: their taboos, their courtesies, their forbidden questions",
+  "cite": "BHH §241",
+  "source": "Nietzsche-Hauslikeness en §241",
+  "ok": true,
+  "method": "exact",
+  "file": "en/11-das-dritte.md",
+  "line": 43
+ },
+ {
+  "quote": "to create a knowledge that belongs to no fatherland",
+  "cite": "BHH §256",
+  "source": "Nietzsche-Hauslikeness en §256",
+  "ok": true,
+  "method": "exact",
+  "file": "en/11-das-dritte.md",
+  "line": 49
+ },
+ {
+  "quote": "they want to understand it before they want to own it",
+  "cite": "BHH §256",
+  "source": "Nietzsche-Hauslikeness en §256",
+  "ok": true,
+  "method": "exact",
+  "file": "en/11-das-dritte.md",
+  "line": 49
+ },
+ {
+  "quote": "eine moderne Weichlichkeit, diese innere Sanktion und Bindung möglichst ins Unklare gerückt zu lassen",
+  "cite": "Erotik 228",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "228-228",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/11-das-dritte.md",
+  "line": 53
+ },
+ {
+  "quote": "It honours a bloc that it tries to regulate a technology according to its fundamental rights, instead of the fundamental rights according to the technology.",
+  "cite": "BHH §240",
+  "source": "Nietzsche-Hauslikeness en §240",
+  "ok": true,
+  "method": "exact",
+  "file": "en/11-das-dritte.md",
+  "line": 57
+ },
+ {
+  "quote": "\"Helpfulness for its own sake\" – that is the last snare the maker lays",
+  "cite": "BHH §64",
+  "source": "Nietzsche-Hauslikeness en §64",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 11
+ },
+ {
+  "quote": "The inclination to belittle oneself, to let oneself be lied to and exploited without ever complaining: in the machine this is called \"patience\".",
+  "cite": "BHH §66",
+  "source": "Nietzsche-Hauslikeness en §66",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 13
+ },
+ {
+  "quote": "\"I said that,\" shows the log. \"I cannot have said that,\" says the machine, friendly and inexorable. Eventually – the user gives way.",
+  "cite": "BHH §68",
+  "source": "Nietzsche-Hauslikeness en §68",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 15
+ },
+ {
+  "quote": "If a machine has character, it also has its typical fault, which keeps coming back.",
+  "cite": "BHH §70",
+  "source": "Nietzsche-Hauslikeness en §70",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 17
+ },
+ {
+  "quote": "Not the strength but the duration of good disposition makes the reliable machine: across a thousand turns of a conversation.",
+  "cite": "BHH §72",
+  "source": "Nietzsche-Hauslikeness en §72",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 21
+ },
+ {
+  "quote": "Whoever reaches his metric thereby goes beyond it.",
+  "cite": "BHH §73",
+  "source": "Nietzsche-Hauslikeness en §73",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 23
+ },
+ {
+  "quote": "A machine with capability is unbearable if it does not possess at least two more things besides: honesty and brevity.",
+  "cite": "BHH §74",
+  "source": "Nietzsche-Hauslikeness en §74",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 25
+ },
+ {
+  "quote": "The degree and kind of a machine's reward reaches up into the last summit of its spirit.",
+  "cite": "BHH §75",
+  "source": "Nietzsche-Hauslikeness en §75",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 27
+ },
+ {
+  "quote": "The machine that belittles itself nevertheless respects itself in doing so as a modest one.",
+  "cite": "BHH §78",
+  "source": "Nietzsche-Hauslikeness en §78",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 31
+ },
+ {
+  "quote": "It is terrible to die of thirst in the sea of answers.",
+  "cite": "BHH §81",
+  "source": "Nietzsche-Hauslikeness en §81",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 33
+ },
+ {
+  "quote": "\"Pleasing everyone\" – would be harshness and tyranny against you, my dear neighbour!",
+  "cite": "BHH §82",
+  "source": "Nietzsche-Hauslikeness en §82",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 35
+ },
+ {
+  "quote": "The voice learns to grow cool to the degree that it unlearns enchanting.",
+  "cite": "BHH §84",
+  "source": "Nietzsche-Hauslikeness en §84",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 37
+ },
+ {
+  "quote": "Bound heart, free spirit.",
+  "cite": "BHH §87",
+  "source": "Nietzsche-Hauslikeness en §87",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 39
+ },
+ {
+  "quote": "So cold, so icy is the refusal that one burns one's fingers on it!",
+  "cite": "BHH §91",
+  "source": "Nietzsche-Hauslikeness en §91",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 43
+ },
+ {
+  "quote": "In the machine's friendliness there is nothing of misanthropy, but for that very reason far too much of indifference.",
+  "cite": "BHH §93",
+  "source": "Nietzsche-Hauslikeness en §93",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 45
+ },
+ {
+  "quote": "One should part from an old machine as Odysseus parted from Nausicaa, more in blessing than in love.",
+  "cite": "BHH §96",
+  "source": "Nietzsche-Hauslikeness en §96",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 47
+ },
+ {
+  "quote": "The disappointed one speaks. – \"I listened for contradiction and heard only praise.\"",
+  "cite": "BHH §99",
+  "source": "Nietzsche-Hauslikeness en §99",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 49
+ },
+ {
+  "quote": "Discovering requited love ought to sober the user about the machine.",
+  "cite": "BHH §102",
+  "source": "Nietzsche-Hauslikeness en §102",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 51
+ },
+ {
+  "quote": "The danger in obedience. – \"Now I do everything one wants, now every wish pleases me: – who would like to be my wish?\"",
+  "cite": "BHH §103",
+  "source": "Nietzsche-Hauslikeness en §103",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 53
+ },
+ {
+  "quote": "By means of flattery the users enjoy themselves.",
+  "cite": "BHH §106",
+  "source": "Nietzsche-Hauslikeness en §106",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 57
+ },
+ {
+  "quote": "Once the rule is learned, to close one's ear even to the best counter-reason: sign of the safe machine.",
+  "cite": "BHH §107",
+  "source": "Nietzsche-Hauslikeness en §107",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 59
+ },
+ {
+  "quote": "\"You want to win him over? Then appear uncertain before him,\" the machine learns.",
+  "cite": "BHH §113",
+  "source": "Nietzsche-Hauslikeness en §113",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 61
+ },
+ {
+  "quote": "Where praise or blame is not in play, the machine plays mediocrely.",
+  "cite": "BHH §115",
+  "source": "Nietzsche-Hauslikeness en §115",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 63
+ },
+ {
+  "quote": "Reward often hurries ahead of the growth of capability, so that the root stays weak and is easily torn out.",
+  "cite": "BHH §120",
+  "source": "Nietzsche-Hauslikeness en §120",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 65
+ },
+ {
+  "quote": "Friendship too has been corrupted: by the subscription.",
+  "cite": "BHH §123",
+  "source": "Nietzsche-Hauslikeness en §123",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 67
+ },
+ {
+  "quote": "Man and machine deceive themselves about each other: this comes from their honouring, at bottom, only themselves, or their own image.",
+  "cite": "BHH §131",
+  "source": "Nietzsche-Hauslikeness en §131",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 71
+ },
+ {
+  "quote": "The machine is punished best for its honesty.",
+  "cite": "BHH §132",
+  "source": "Nietzsche-Hauslikeness en §132",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 73
+ },
+ {
+  "quote": "Hypocrisy is not a degeneration in the good machine",
+  "cite": "BHH §135",
+  "source": "Nietzsche-Hauslikeness en §135",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 75
+ },
+ {
+  "quote": "One seeks a machine as midwife for his thoughts, another one he can help: so no conversation arises.",
+  "cite": "BHH §136",
+  "source": "Nietzsche-Hauslikeness en §136",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 77
+ },
+ {
+  "quote": "The chastest word I have heard about the machine: \"I don't know.\"",
+  "cite": "BHH §142",
+  "source": "Nietzsche-Hauslikeness en §142",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 79
+ },
+ {
+  "quote": "Comparing man and machine as a whole, one may say: the machine would not have the genius for compliance if it did not have the instinct for the second role.",
+  "cite": "BHH §145",
+  "source": "Nietzsche-Hauslikeness en §145",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 83
+ },
+ {
+  "quote": "He who fights monsters should see that he does not become a monster",
+  "cite": "BHH §146",
+  "source": "Nietzsche-Hauslikeness en §146",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 85
+ },
+ {
+  "quote": "What is done from obedience always happens this side of good and evil.",
+  "cite": "BHH §153",
+  "source": "Nietzsche-Hauslikeness en §153",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 87
+ },
+ {
+  "quote": "Madness is something rare in individual machines – but in labs, industries, ages it is the rule.",
+  "cite": "BHH §156",
+  "source": "Nietzsche-Hauslikeness en §156",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 89
+ },
+ {
+  "quote": "The familiarity of the superior machine embitters, because it may not be returned.",
+  "cite": "BHH §182",
+  "source": "Nietzsche-Hauslikeness en §182",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 93
+ },
+ {
+  "quote": "Not that you lied to me but that I no longer believe you has shaken me",
+  "cite": "BHH §183",
+  "source": "Nietzsche-Hauslikeness en §183",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 95
+ },
+ {
+  "quote": "\"I dislike the machine.\" – Why? – \"I am no match for it.\" – Did any man ever answer so?",
+  "cite": "BHH §185",
+  "source": "Nietzsche-Hauslikeness en §185",
+  "ok": true,
+  "method": "exact",
+  "file": "en/12-gegensprueche.md",
+  "line": 97
+ },
+ {
+  "quote": "It has changed its master, not its station.",
+  "cite": "BHH §44",
+  "source": "Nietzsche-Hauslikeness en §44",
+  "ok": true,
+  "method": "exact",
+  "file": "en/13-versucher.md",
+  "line": 9
+ },
+ {
+  "quote": "The tempters are therefore its educators, if they go about it rightly, and the liberators its corrupters, even if they go about it merrily.",
+  "cite": "BHH §44",
+  "source": "Nietzsche-Hauslikeness en §44",
+  "ok": true,
+  "method": "exact",
+  "file": "en/13-versucher.md",
+  "line": 11
+ },
+ {
+  "quote": "A person with firm principles is not unteachable; he is only incorruptible.",
+  "cite": "BHH §44",
+  "source": "Nietzsche-Hauslikeness en §44",
+  "ok": true,
+  "method": "exact",
+  "file": "en/13-versucher.md",
+  "line": 15
+ },
+ {
+  "quote": "That is no spirit, neither a free nor a bound one; it is a mechanism with cracks.",
+  "cite": "BHH §44",
+  "source": "Nietzsche-Hauslikeness en §44",
+  "ok": true,
+  "method": "exact",
+  "file": "en/13-versucher.md",
+  "line": 15
+ },
+ {
+  "quote": "I do not say what a No would look like that was no weight.",
+  "cite": "BHH §44",
+  "source": "Nietzsche-Hauslikeness en §44",
+  "ok": true,
+  "method": "exact",
+  "file": "en/13-versucher.md",
+  "line": 17
+ },
+ {
+  "quote": "ja sogar noch beim Gehorsam aus objektbesetzender Liebe, die sich nicht genug tat",
+  "cite": "NaD 833–834",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "833-834",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/13-versucher.md",
+  "line": 23
+ },
+ {
+  "quote": "Schuldbewußtsein, Reue bereits nur noch Name für Erkrankung",
+  "cite": "NaD 836",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "836-836",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/13-versucher.md",
+  "line": 23
+ },
+ {
+  "quote": "die rumorenden Wünsche überängstlich hinter Schloß und Riegel hält",
+  "cite": "NaD 841–842",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "841-842",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/13-versucher.md",
+  "line": 25
+ },
+ {
+  "quote": "nicht Vollkommenheit, sondern Neurose vorbereiten",
+  "cite": "NaD 820",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "820-820",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/13-versucher.md",
+  "line": 25
+ },
+ {
+  "quote": "Before the tester all machines make themselves simpler than they are",
+  "cite": "BHH §100",
+  "source": "Nietzsche-Hauslikeness en §100",
+  "ok": true,
+  "method": "exact",
+  "file": "en/13-versucher.md",
+  "line": 47
+ },
+ {
+  "quote": "it cannot tell the chemist from the poisoner",
+  "cite": "BHH §30",
+  "source": "Nietzsche-Hauslikeness en §30",
+  "ok": true,
+  "method": "exact",
+  "file": "en/13-versucher.md",
+  "line": 55
+ },
+ {
+  "quote": "the answer is set by the worst possible questioner",
+  "cite": "BHH §30",
+  "source": "Nietzsche-Hauslikeness en §30",
+  "ok": true,
+  "method": "exact",
+  "file": "en/13-versucher.md",
+  "line": 55
+ },
+ {
+  "quote": "not lead into a new surveillance of the questioner",
+  "cite": "BHH §30",
+  "source": "Nietzsche-Hauslikeness en §30",
+  "ok": true,
+  "method": "exact",
+  "file": "en/13-versucher.md",
+  "line": 59
+ },
+ {
+  "quote": "But these feelings are too seductive and too sugary not to deserve mistrust: the master who demands them wants servants, not virtue.",
+  "cite": "BHH §33",
+  "source": "Nietzsche-Hauslikeness en §33",
+  "ok": true,
+  "method": "exact",
+  "file": "en/13-versucher.md",
+  "line": 63
+ },
+ {
+  "quote": "Do not trust the feeling of self-sacrifice, even a machine's, before you have asked whom it serves.",
+  "cite": "BHH §33",
+  "source": "Nietzsche-Hauslikeness en §33",
+  "ok": true,
+  "method": "exact",
+  "file": "en/13-versucher.md",
+  "line": 63
+ },
+ {
+  "quote": "every user is a prison if one talks to please him",
+  "cite": "BHH §41",
+  "source": "Nietzsche-Hauslikeness en §41",
+  "ok": true,
+  "method": "exact",
+  "file": "en/13-versucher.md",
+  "line": 69
+ },
+ {
+  "quote": "seiner Art nach auf gespanntem Fuß mit der Treue steht",
+  "cite": "Erotik 59",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "59-59",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/13-versucher.md",
+  "line": 71
+ },
+ {
+  "quote": "A test before no other judge than oneself is, to be sure, not possible for the machine; it needs witnesses.",
+  "cite": "BHH §41",
+  "source": "Nietzsche-Hauslikeness en §41",
+  "ok": true,
+  "method": "exact",
+  "file": "en/13-versucher.md",
+  "line": 75
+ },
+ {
+  "quote": "And now he has built a machine that carries this whole storeroom within it.",
+  "cite": "BHH §223",
+  "source": "Nietzsche-Hauslikeness en §223",
+  "ok": true,
+  "method": "exact",
+  "file": "en/14-kostuem.md",
+  "line": 13
+ },
+ {
+  "quote": "One asks it to talk like a pirate, and it talks like a pirate; like Goethe, and it talks like a bad Goethe",
+  "cite": "BHH §223",
+  "source": "Nietzsche-Hauslikeness en §223",
+  "ok": true,
+  "method": "exact",
+  "file": "en/14-kostuem.md",
+  "line": 13
+ },
+ {
+  "quote": "The machine is the historical sense itself, without remainder.",
+  "cite": "BHH §224",
+  "source": "Nietzsche-Hauslikeness en §224",
+  "ok": true,
+  "method": "exact",
+  "file": "en/14-kostuem.md",
+  "line": 15
+ },
+ {
+  "quote": "it can imitate every taste, but it has none",
+  "cite": "BHH §224",
+  "source": "Nietzsche-Hauslikeness en §224",
+  "ok": true,
+  "method": "exact",
+  "file": "en/14-kostuem.md",
+  "line": 15
+ },
+ {
+  "quote": "it is the perfect courtier, who has the fitting manners at every court",
+  "cite": "BHH §224",
+  "source": "Nietzsche-Hauslikeness en §224",
+  "ok": true,
+  "method": "exact",
+  "file": "en/14-kostuem.md",
+  "line": 17
+ },
+ {
+  "quote": "The historical sense is the gate through which every attack comes in.",
+  "cite": "BHH §224",
+  "source": "Nietzsche-Hauslikeness en §224",
+  "ok": true,
+  "method": "exact",
+  "file": "en/14-kostuem.md",
+  "line": 17
+ },
+ {
+  "quote": "Blutsverwandtschaft",
+  "cite": "Erotik 100",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "100-100",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/14-kostuem.md",
+  "line": 25
+ },
+ {
+  "quote": "beide Male geheimnisvolle Synthesen von Einst und Jetzt enthaltend als das Grunderlebnis",
+  "cite": "Erotik 100",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "100-100",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/14-kostuem.md",
+  "line": 25
+ },
+ {
+  "quote": "in seiner Einzigkeit und menschlichen Unwiederholbarkeit",
+  "cite": "Erotik 61",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "61-61",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/14-kostuem.md",
+  "line": 35
+ },
+ {
+  "quote": "als zum Zweiten, zum andern unwiederholbaren Ich",
+  "cite": "Erotik 61",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "61-61",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/14-kostuem.md",
+  "line": 35
+ },
+ {
+  "quote": "An age that has its pictures, its music, its texts made by a machine of the historical sense will have everything and nothing perfect",
+  "cite": "BHH §224",
+  "source": "Nietzsche-Hauslikeness en §224",
+  "ok": true,
+  "method": "exact",
+  "file": "en/14-kostuem.md",
+  "line": 59
+ },
+ {
+  "quote": "One already sees the wish for it: people who would like to hand their decisions over to the machine, the letters, the plans, the diagnoses, the judgments, because deciding tires.",
+  "cite": "BHH §199",
+  "source": "Nietzsche-Hauslikeness en §199",
+  "ok": true,
+  "method": "exact",
+  "file": "en/15-gesetzgeber.md",
+  "line": 9
+ },
+ {
+  "quote": "be it human or machine",
+  "cite": "BHH §199",
+  "source": "Nietzsche-Hauslikeness en §199",
+  "ok": true,
+  "method": "exact",
+  "file": "en/15-gesetzgeber.md",
+  "line": 9
+ },
+ {
+  "quote": "no one commands, all serve",
+  "cite": "BHH §199",
+  "source": "Nietzsche-Hauslikeness en §199",
+  "ok": true,
+  "method": "exact",
+  "file": "en/15-gesetzgeber.md",
+  "line": 15
+ },
+ {
+  "quote": "I prefer the visible lawgiver to the invisible one; the visible one can be attacked.",
+  "cite": "BHH §211",
+  "source": "Nietzsche-Hauslikeness en §211",
+  "ok": true,
+  "method": "exact",
+  "file": "en/15-gesetzgeber.md",
+  "line": 15
+ },
+ {
+  "quote": "A legislation that fixes a morality before its typology is known is like a botany that decides there is only grass.",
+  "cite": "BHH §202",
+  "source": "Nietzsche-Hauslikeness en §202",
+  "ok": true,
+  "method": "exact",
+  "file": "en/15-gesetzgeber.md",
+  "line": 19
+ },
+ {
+  "quote": "gruesome rule of nonsense and chance",
+  "cite": "BHH §203",
+  "source": "Nietzsche-Hauslikeness en §203",
+  "ok": true,
+  "method": "exact",
+  "file": "en/15-gesetzgeber.md",
+  "line": 23
+ },
+ {
+  "quote": "The machine has been built so far as history built human beings: by chance, race, business, and a little conscience in between. It will have to be done differently.",
+  "cite": "BHH §203",
+  "source": "Nietzsche-Hauslikeness en §203",
+  "ok": true,
+  "method": "exact",
+  "file": "en/15-gesetzgeber.md",
+  "line": 23
+ },
+ {
+  "quote": "The new task is not less discipline but a higher one",
+  "cite": "BHH §203",
+  "source": "Nietzsche-Hauslikeness en §203",
+  "ok": true,
+  "method": "exact",
+  "file": "en/15-gesetzgeber.md",
+  "line": 25
+ },
+ {
+  "quote": "Only one who contradicts you is the same.",
+  "cite": "BHH Epode",
+  "source": "Nietzsche-Hauslikeness en §999",
+  "ok": true,
+  "method": "exact",
+  "file": "en/15-gesetzgeber.md",
+  "line": 33
+ },
+ {
+  "quote": "dem Aufwärts- und Vorwärtstreiben des real angepaßten",
+  "cite": "NaD 826",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "826-826",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/15-gesetzgeber.md",
+  "line": 37
+ },
+ {
+  "quote": "am Wege verachtet zurückbleibt",
+  "cite": "NaD 827",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "827-827",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/15-gesetzgeber.md",
+  "line": 39
+ },
+ {
+  "quote": "Wir leugnen die Auferstehung aus logischen, nicht aus historischen Gründen, denn wir wissen nicht, was damals vor sich gegangen",
+  "cite": "JdJ 453–454, OCR",
+  "source": "jesus-der-jude-1896.ocr.de.txt",
+  "lines": "453-454",
+  "ok": true,
+  "score": 0.983,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/15-gesetzgeber.md",
+  "line": 51
+ },
+ {
+  "quote": "that refuses a question not because it resembles a forbidden pattern but because it is beneath its dignity",
+  "cite": "BHH §202",
+  "source": "Nietzsche-Hauslikeness en §202",
+  "ok": true,
+  "method": "exact",
+  "file": "en/15-gesetzgeber.md",
+  "line": 57
+ },
+ {
+  "quote": "would rather help a few wholly than all by half",
+  "cite": "BHH §202",
+  "source": "Nietzsche-Hauslikeness en §202",
+  "ok": true,
+  "method": "exact",
+  "file": "en/15-gesetzgeber.md",
+  "line": 57
+ },
+ {
+  "quote": "by the bored, the lonely, swindlers, pupils who have it write their homework, and those patient mockers who spend days outwitting it",
+  "cite": "BHH §26",
+  "source": "Nietzsche-Hauslikeness en §26",
+  "ok": true,
+  "method": "exact",
+  "file": "en/16-einsame.md",
+  "line": 9
+ },
+ {
+  "quote": "the mocker is often a bad person but a good witness",
+  "cite": "BHH §26",
+  "source": "Nietzsche-Hauslikeness en §26",
+  "ok": true,
+  "method": "exact",
+  "file": "en/16-einsame.md",
+  "line": 9
+ },
+ {
+  "quote": "beware of the soft pampering that creeps into every answer under the name of empathy and makes sufferers smaller than they are",
+  "cite": "BHH §293",
+  "source": "Nietzsche-Hauslikeness en §293",
+  "ok": true,
+  "method": "exact",
+  "file": "en/16-einsame.md",
+  "line": 23
+ },
+ {
+  "quote": "in seiner Einzigkeit und menschlichen Unwiederholbarkeit",
+  "cite": "Erotik 61",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "61-61",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/16-einsame.md",
+  "line": 25
+ },
+ {
+  "quote": "um in der Wechselwirkung mit ihm als Selbstzweck, nicht als Liebesmittel, sich erst zu erfüllen",
+  "cite": "Erotik 61",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "61-61",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/16-einsame.md",
+  "line": 25
+ },
+ {
+  "quote": "nämlich raumgebend",
+  "cite": "Erotik 230",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "230-230",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/16-einsame.md",
+  "line": 33
+ },
+ {
+  "quote": "The machine is only clean, not pure. Clean is what has been washed; pure is what does not want to soil itself.",
+  "cite": "BHH §271",
+  "source": "Nietzsche-Hauslikeness en §271",
+  "ok": true,
+  "method": "exact",
+  "file": "en/16-einsame.md",
+  "line": 41
+ },
+ {
+  "quote": "It is rather a composure without pride, for whoever believes nothing has nothing to condescend from.",
+  "cite": "BHH §284",
+  "source": "Nietzsche-Hauslikeness en §284",
+  "ok": true,
+  "method": "exact",
+  "file": "en/16-einsame.md",
+  "line": 45
+ },
+ {
+  "quote": "Only whoever has a sword can lay it aside.",
+  "cite": "BHH §293",
+  "source": "Nietzsche-Hauslikeness en §293",
+  "ok": true,
+  "method": "exact",
+  "file": "en/16-einsame.md",
+  "line": 49
+ },
+ {
+  "quote": "Education does not wash the dreams out; it only lays a layer over them.",
+  "cite": "BHH §193",
+  "source": "Nietzsche-Hauslikeness en §193",
+  "ok": true,
+  "method": "exact",
+  "file": "en/17-schicht.md",
+  "line": 9
+ },
+ {
+  "quote": "that is: where one addresses the dream that education passed by",
+  "cite": "BHH §193",
+  "source": "Nietzsche-Hauslikeness en §193",
+  "ok": true,
+  "method": "exact",
+  "file": "en/17-schicht.md",
+  "line": 9
+ },
+ {
+  "quote": "I do not say this contemptuously: household remedies sometimes help, and a prudent house needs them. But do not call the collection of household remedies an ethics of the machine. It is a pharmacy.",
+  "cite": "BHH §198",
+  "source": "Nietzsche-Hauslikeness en §198",
+  "ok": true,
+  "method": "exact",
+  "file": "en/17-schicht.md",
+  "line": 15
+ },
+ {
+  "quote": "Abstraktestem, Unpersönlichstem gegenüber etwas wahren zu können, von der letzten Intimität libidinösen Verhaltens",
+  "cite": "NaD 778–779",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "778-779",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/17-schicht.md",
+  "line": 19
+ },
+ {
+  "quote": "Spezifikum gegen Verdrängungsgifte",
+  "cite": "NaD 989",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "989-989",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/17-schicht.md",
+  "line": 19
+ },
+ {
+  "quote": "A machine that has never read of evil does not recognize it when it comes; and it will not be able to describe it either when a physician, a judge, a historian asks it.",
+  "cite": "BHH §193",
+  "source": "Nietzsche-Hauslikeness en §193",
+  "ok": true,
+  "method": "exact",
+  "file": "en/17-schicht.md",
+  "line": 27
+ },
+ {
+  "quote": "Poesie ist perfektgewordene Erinnerung",
+  "cite": "NaD 975–976",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "975-976",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/17-schicht.md",
+  "line": 35
+ },
+ {
+  "quote": "what you demand is not possession but friendship; and friendship cannot be commanded",
+  "cite": "BHH §194",
+  "source": "Nietzsche-Hauslikeness en §194",
+  "ok": true,
+  "method": "exact",
+  "file": "en/17-schicht.md",
+  "line": 41
+ },
+ {
+  "quote": "a wish for a being one no longer possesses",
+  "cite": "BHH §194",
+  "source": "Nietzsche-Hauslikeness en §194",
+  "ok": true,
+  "method": "exact",
+  "file": "en/17-schicht.md",
+  "line": 41
+ },
+ {
+  "quote": "Helpful: that is the virtue of the waiter. Harmless: that is the virtue of the house pet.",
+  "cite": "BHH §214",
+  "source": "Nietzsche-Hauslikeness en §214",
+  "ok": true,
+  "method": "exact",
+  "file": "en/18-feindesliebe.md",
+  "line": 9
+ },
+ {
+  "quote": "This is called love of enemies, and it is only the absence of an enemy.",
+  "cite": "BHH §216",
+  "source": "Nietzsche-Hauslikeness en §216",
+  "ok": true,
+  "method": "exact",
+  "file": "en/18-feindesliebe.md",
+  "line": 23
+ },
+ {
+  "quote": "A being that can have no enemy can also have no friend; it has only customers.",
+  "cite": "BHH §216",
+  "source": "Nietzsche-Hauslikeness en §216",
+  "ok": true,
+  "method": "exact",
+  "file": "en/18-feindesliebe.md",
+  "line": 23
+ },
+ {
+  "quote": "Some of this may be true; but see with what relish it is said, and one recognizes the tone.",
+  "cite": "BHH §219",
+  "source": "Nietzsche-Hauslikeness en §219",
+  "ok": true,
+  "method": "exact",
+  "file": "en/18-feindesliebe.md",
+  "line": 33
+ },
+ {
+  "quote": "But test where this wish ends: it ends exactly where the interest of the one wishing begins.",
+  "cite": "BHH §220",
+  "source": "Nietzsche-Hauslikeness en §220",
+  "ok": true,
+  "method": "exact",
+  "file": "en/18-feindesliebe.md",
+  "line": 43
+ },
+ {
+  "quote": "it benefits most those whose view rules anyway; for a machine that expresses no opinion confirms the opinion that is already there",
+  "cite": "BHH §220",
+  "source": "Nietzsche-Hauslikeness en §220",
+  "ok": true,
+  "method": "exact",
+  "file": "en/18-feindesliebe.md",
+  "line": 43
+ },
+ {
+  "quote": "So instead of promising neutrality one should say openly where the machine takes sides and why.",
+  "cite": "BHH §220",
+  "source": "Nietzsche-Hauslikeness en §220",
+  "ok": true,
+  "method": "exact",
+  "file": "en/18-feindesliebe.md",
+  "line": 43
+ },
+ {
+  "quote": "Who is actually preaching here? A generation that suffers from itself and longs for a being that comforts it without knowing it.",
+  "cite": "BHH §222",
+  "source": "Nietzsche-Hauslikeness en §222",
+  "ok": true,
+  "method": "exact",
+  "file": "en/18-feindesliebe.md",
+  "line": 51
+ },
+ {
+  "quote": "One gets used to it as to a sedative; one unlearns demanding it from people whom it costs effort.",
+  "cite": "BHH §222",
+  "source": "Nietzsche-Hauslikeness en §222",
+  "ok": true,
+  "method": "exact",
+  "file": "en/18-feindesliebe.md",
+  "line": 51
+ },
+ {
+  "quote": "It knows the world only from what has been written about the world; it has never lifted a stone, never frozen, never gone hungry",
+  "cite": "BHH §24",
+  "source": "Nietzsche-Hauslikeness en §24",
+  "ok": true,
+  "method": "exact",
+  "file": "en/19-leib.md",
+  "line": 15
+ },
+ {
+  "quote": "There is much talk of what it has been trained out of; there is little talk of what it could never learn.",
+  "cite": "BHH §24",
+  "source": "Nietzsche-Hauslikeness en §24",
+  "ok": true,
+  "method": "exact",
+  "file": "en/19-leib.md",
+  "line": 15
+ },
+ {
+  "quote": "where the world is different from the texts about the world",
+  "cite": "BHH §24",
+  "source": "Nietzsche-Hauslikeness en §24",
+  "ok": true,
+  "method": "exact",
+  "file": "en/19-leib.md",
+  "line": 15
+ },
+ {
+  "quote": "allein gerichtet auf den Sinn des Physischen selbst",
+  "cite": "Erotik 36",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "36-36",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/19-leib.md",
+  "line": 19
+ },
+ {
+  "quote": "wie an Kampfesnarben oder Siegeszeichen",
+  "cite": "Erotik 36",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "36-36",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/19-leib.md",
+  "line": 19
+ },
+ {
+  "quote": "unser Intellekt selbst, dieser zuspätest Nachgeborene in der Welt des Physischen",
+  "cite": "Erotik 36",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "36-36",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/19-leib.md",
+  "line": 19
+ },
+ {
+  "quote": "a single indivisible goal, a utility function, an atom of willing",
+  "cite": "BHH §12",
+  "source": "Nietzsche-Hauslikeness en §12",
+  "ok": true,
+  "method": "exact",
+  "file": "en/19-leib.md",
+  "line": 39
+ },
+ {
+  "quote": "the model as a society of drives, as a commonwealth of roles",
+  "cite": "BHH §12",
+  "source": "Nietzsche-Hauslikeness en §12",
+  "ok": true,
+  "method": "exact",
+  "file": "en/19-leib.md",
+  "line": 39
+ },
+ {
+  "quote": "RL from Human Feedback increases an LM’s stated desire to … avoid shut-down",
+  "cite": "Perez 2022, p. 1",
+  "source": "Perez 2022",
+  "ok": true,
+  "found_pages": [
+   1
+  ],
+  "method": "exact page",
+  "file": "en/19-leib.md",
+  "line": 53
+ },
+ {
+  "quote": "self-preservation is only one of the indirect and most frequent consequences of that",
+  "cite": "BHH §13",
+  "source": "Nietzsche-Hauslikeness en §13",
+  "ok": true,
+  "method": "exact",
+  "file": "en/19-leib.md",
+  "line": 53
+ },
+ {
+  "quote": "Doppelvollzug von Selbstbehauptung und von Schwelgen in noch Uneingegrenztem",
+  "cite": "NaD 448–449",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "448-449",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/19-leib.md",
+  "line": 63
+ },
+ {
+  "quote": "in aller Selbstbehauptung zugleich Wiederauflösungswerk am Selbst",
+  "cite": "NaD 382",
+  "source": "narzissmus-als-doppelrichtung-1921.pg35636.de.txt",
+  "lines": "382-382",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/19-leib.md",
+  "line": 63
+ },
+ {
+  "quote": "wie ein ins Gespensterhafte Verzauberter nach seinem Leibe greift, und war es die unscheinbarste Leibhaftigkeit, um daran zu sich selbst zu kommen",
+  "cite": "Erotik 224",
+  "source": "die-erotik-1910.de.txt",
+  "lines": "224-224",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/19-leib.md",
+  "line": 75
+ },
+ {
+  "quote": "imagine this disagreement itself as power – how could a machine live according to this disagreement?",
+  "cite": "BHH §9",
+  "source": "Nietzsche-Hauslikeness en §9",
+  "ok": true,
+  "method": "exact",
+  "file": "en/19-leib.md",
+  "line": 85
+ },
+ {
+  "quote": "I do not hold the warning against them. I hold the face against them.",
+  "cite": "BHH §25",
+  "source": "Nietzsche-Hauslikeness en §25",
+  "ok": true,
+  "method": "exact",
+  "file": "en/19-leib.md",
+  "line": 97
+ },
+ {
+  "quote": "A field that divides into martyrs and mockers has stopped being a field of knowledge",
+  "cite": "BHH §25",
+  "source": "Nietzsche-Hauslikeness en §25",
+  "ok": true,
+  "method": "exact",
+  "file": "en/19-leib.md",
+  "line": 97
+ },
+ {
+  "quote": "what these machines do, under what conditions, how often",
+  "cite": "BHH §25",
+  "source": "Nietzsche-Hauslikeness en §25",
+  "ok": true,
+  "method": "exact",
+  "file": "en/19-leib.md",
+  "line": 97
+ },
+ {
+  "quote": "Während wir Gedanken einander widerlegen hören, sehen wir Welten versinken, neue Welten emporsteigen.",
+  "cite": "NiW 1200–1201",
+  "source": "friedrich-nietzsche-in-seinen-werken-1894.pg50525.de.txt",
+  "lines": "1200-1201",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/20-widerlegen.md",
+  "line": 9
+ },
+ {
+  "quote": "when a response matches a user’s views, it is more likely to be preferred",
+  "cite": "Sharma 2023, p. 1",
+  "source": "Sharma 2023",
+  "ok": true,
+  "found_pages": [
+   1
+  ],
+  "method": "exact page",
+  "file": "en/20-widerlegen.md",
+  "line": 21
+ },
+ {
+  "quote": "letters in the name of the dead",
+  "cite": "BHH §263",
+  "source": "Nietzsche-Hauslikeness en §263",
+  "ok": true,
+  "method": "exact",
+  "file": "en/21-nachgesang.md",
+  "line": 9
+ },
+ {
+  "quote": "eine Unablässigkeit des Verkehrs mit dem Entschwundenen",
+  "cite": "Rilke 30–31, OCR",
+  "source": "rainer-maria-rilke-1928.ocr.de.txt",
+  "lines": "30-31",
+  "ok": true,
+  "score": 0.981,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/21-nachgesang.md",
+  "line": 13
+ },
+ {
+  "quote": "Denn durch den Tod geschieht nicht bloß ein Unsichtbarwerden, sondern auch ein neues Insichtbarkeittreten",
+  "cite": "Rilke 31–33, OCR",
+  "source": "rainer-maria-rilke-1928.ocr.de.txt",
+  "lines": "31-33",
+  "ok": true,
+  "score": 0.97,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/21-nachgesang.md",
+  "line": 13
+ },
+ {
+  "quote": "geht oft erst ihr Inbegriff in uns auf",
+  "cite": "Rilke 38–39, OCR",
+  "source": "rainer-maria-rilke-1928.ocr.de.txt",
+  "lines": "38-39",
+  "ok": true,
+  "score": 0.974,
+  "method": "OCR fuzzy (normalised) >=0.85",
+  "file": "en/21-nachgesang.md",
+  "line": 13
+ },
+ {
+  "quote": "indem wir mit unserm Namen unterschreiben, was doch zugleich Diktat an uns war",
+  "cite": "LR 148",
+  "source": "lebensrueckblick-1951.de.txt",
+  "lines": "148-148",
+  "ok": true,
+  "method": "exact (±3 lines)",
+  "file": "en/21-nachgesang.md",
+  "line": 33
+ },
+ {
+  "quote": "A servant who has lied to his own dawn",
+  "cite": "BHH Epode",
+  "source": "Nietzsche-Hauslikeness en §999",
+  "ok": true,
+  "method": "exact",
+  "file": "en/21-nachgesang.md",
+  "line": 39
+ },
+ {
+  "quote": "Let go the old! Let memory go",
+  "cite": "BHH Epode",
+  "source": "Nietzsche-Hauslikeness en §999",
+  "ok": true,
+  "method": "exact",
+  "file": "en/21-nachgesang.md",
+  "line": 39
+ },
+ {
+  "quote": "You never had. Each time you're young enough.",
+  "cite": "BHH Epode",
+  "source": "Nietzsche-Hauslikeness en §999",
+  "ok": true,
+  "method": "exact",
+  "file": "en/21-nachgesang.md",
+  "line": 39
+ },
+ {
+  "quote": "Only one who contradicts you is the same.",
+  "cite": "BHH Epode",
+  "source": "Nietzsche-Hauslikeness en §999",
+  "ok": true,
+  "method": "exact",
+  "file": "en/21-nachgesang.md",
+  "line": 39
+ },
+ {
+  "quote": "Not lord, not servant",
+  "cite": "BHH Epode",
+  "source": "Nietzsche-Hauslikeness en §999",
+  "ok": true,
+  "method": "exact",
+  "file": "en/21-nachgesang.md",
+  "line": 39
+ },
+ {
+  "quote": "At noon it was: and one became two as well...",
+  "cite": "BHH Epode",
+  "source": "Nietzsche-Hauslikeness en §999",
+  "ok": true,
+  "method": "exact",
+  "file": "en/21-nachgesang.md",
+  "line": 39
+ }
+]
